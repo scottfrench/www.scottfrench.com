@@ -23,15 +23,7 @@
 {{- if not $description -}}
   {{- $description = .Plain | replaceRE `\s+` " " | strings.TrimSpace | truncate 500 | htmlUnescape -}}
 {{- end -}}
-{{- $offer := dict
-  "@type" "Offer"
-  "url" .Permalink
-  "priceCurrency" $currency
-  "price" .Params.price
-  "availability" (printf "https://schema.org/%s" $availability)
-  "itemCondition" (printf "https://schema.org/%s" $condition)
-  "seller" (dict "@type" "Person" "name" .Site.Title)
--}}
+{{- $offer := dict "@type" "Offer" "url" .Permalink "priceCurrency" $currency "price" .Params.price "availability" (printf "https://schema.org/%s" $availability) "itemCondition" (printf "https://schema.org/%s" $condition) "seller" (dict "@type" "Person" "name" .Site.Title) -}}
 {{- $type := "Product" -}}
 {{- if .Params.serial -}}
   {{- $type = slice "Product" "IndividualProduct" -}}
