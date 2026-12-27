@@ -1,19 +1,9 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>September-2023-Update on Scott French</title>
-    <link>/tags/september-2023-update/</link>
-    <description>Recent content in September-2023-Update on Scott French</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 07 Oct 2023 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/september-2023-update/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>September 2023 Update</title>
-      <link>/journal/2023/10/07/september-2023-update/</link>
-      <pubDate>Sat, 07 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/10/07/september-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    September brought along some interesting new things. I made the first two versions of this combination&#xA;    recessed side jack. The idea here is that this is overly thick, so when it gets recessed into the side&#xA;    of the guitar there should be enough material proud of the edge that it can be machined down to match&#xA;    the curve of the body and still have everything tucked up inside. These versions are a little bigger&#xA;    than they need to be so I&#39;ll have to make some updates. I did decide I want to go with the scalloped&#xA;    side walls instead of straight walls so the last photo here is closer to what the final version&#xA;    will be.&#xA;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>September-2023-Update on Scott French</title><link>/tags/september-2023-update/</link><description>Recent content in September-2023-Update on Scott French</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 07 Oct 2023 00:00:00 +0000</lastBuildDate><atom:link href="/tags/september-2023-update/index.xml" rel="self" type="application/rss+xml"/><item><title>September 2023 Update</title><link>/journal/2023/10/07/september-2023-update/</link><pubDate>Sat, 07 Oct 2023 00:00:00 +0000</pubDate><guid>/journal/2023/10/07/september-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ September brought along some interesting new things. I made the first two versions of this combination
+ recessed side jack. The idea here is that this is overly thick, so when it gets recessed into the side
+ of the guitar there should be enough material proud of the edge that it can be machined down to match
+ the curve of the body and still have everything tucked up inside. These versions are a little bigger
+ than they need to be so I'll have to make some updates. I did decide I want to go with the scalloped
+ side walls instead of straight walls so the last photo here is closer to what the final version
+ will be.
+&lt;/p&gt;</description></item></channel></rss>

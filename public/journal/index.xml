@@ -1,362 +1,440 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Journal on Scott French</title>
-    <link>/journal/</link>
-    <description>Recent content in Journal on Scott French</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 31 Dec 2023 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/journal/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>2023 Year End Update</title>
-      <link>/journal/2023/12/31/2023-year-end-update/</link>
-      <pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/12/31/2023-year-end-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    In October I lost the thread on my guitar projects. In September school really starts getting going for my kids.&#xA;    In early October we have my son&#39;s birthday, then my wife&#39;s birthday. Then a family camping trip, then Halloween,&#xA;    Thanksgiving, colder weather, and a big, slow, frustrating project at work. Then weeks of holiday prep, family&#xA;    Christmas, and finally the New Year. I lost the thread! It&#39;s happened around late fall many times in past years,&#xA;    but it was a especially frustrating this time because in 2023 I had been making very stead progress.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kauerfest 2023</title>
-      <link>/journal/2023/10/16/kauerfest-2023/</link>
-      <pubDate>Mon, 16 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/10/16/kauerfest-2023/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    I had a fun day down at &lt;a href=&#34;https://www.kauerguitars.com&#34; target=&#34;_blank&#34;&gt;Kauer Guitars&lt;/a&gt;&#39; Kauerfest 2023 on the 16th.&#xA;    I met some cool people and there were many nice guitars. Above all it&#39;s always very interesting to get a look&#xA;    inside someone&#39;s production and see how they do things. It&#39;s been really cool watching Kauer grow and gain a&#xA;    large following. I could see many people there were very invested in Doug&#39;s instruments and community which&#xA;    was very impressive and inspiring. It was also great to meet a few of Kauer&#39;s very talented employees. It was&#xA;    obvious how much buy-in and pride they had in working there.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>October 2023 Update</title>
-      <link>/journal/2023/10/10/october-2023-update/</link>
-      <pubDate>Tue, 10 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/10/10/october-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    I had my toes in the DIY/maker scene as 3D printers were starting to get popular a few years back&#xA;    and often thought about how they could be used for guitar building. Over and over again I came to&#xA;    the conclusion that there wasn&#39;t a place on a guitar that I would want to use a 3D printed part, and&#xA;    for the most part I still feel the same way. Over time I have definitely been moving away from using&#xA;    most kinds of plastic on my instruments if possible. I know 3D printed metal is becoming popular,&#xA;    but that&#39;s beyond the scope of a home user like myself for now. &#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>September 2023 Update</title>
-      <link>/journal/2023/10/07/september-2023-update/</link>
-      <pubDate>Sat, 07 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/10/07/september-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    September brought along some interesting new things. I made the first two versions of this combination&#xA;    recessed side jack. The idea here is that this is overly thick, so when it gets recessed into the side&#xA;    of the guitar there should be enough material proud of the edge that it can be machined down to match&#xA;    the curve of the body and still have everything tucked up inside. These versions are a little bigger&#xA;    than they need to be so I&#39;ll have to make some updates. I did decide I want to go with the scalloped&#xA;    side walls instead of straight walls so the last photo here is closer to what the final version&#xA;    will be.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>August 2023 Update</title>
-      <link>/journal/2023/08/31/august-2023-update/</link>
-      <pubDate>Thu, 31 Aug 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/08/31/august-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    Lots of great progress on the new SF3 body this month. Things started strong by finishing the top&#xA;    carving over the course of a few days. This is a spot I was a bit stuck on mentally as there are so&#xA;    many different ways to go about it, but in the end I think it turned out pretty well. Check out the&#xA;    close to final version below.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    &lt;a href=&#34;/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/&#34;&gt;&lt;i class=&#34;bi bi-tools me-1&#34;&gt;&lt;/i&gt;Chambered&#xA;        Claro Walnut SF3 Carve Top Guitar&lt;/a&gt;&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>July 2023 Update</title>
-      <link>/journal/2023/07/31/july-2023-update/</link>
-      <pubDate>Mon, 31 Jul 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/07/31/july-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    July came and went in a flash. At the start of the month I spent some time building a flexible&#xA;    side-dot drilling jig and toward the end of the month I started roughing out the neck heel and&#xA;    headstock. More photos of the progress at the instrument page below.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    &lt;a href=&#34;/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/&#34;&gt;&lt;i class=&#34;bi bi-tools me-1&#34;&gt;&lt;/i&gt;Chambered&#xA;        Claro Walnut SF3 Carve Top Guitar&lt;/a&gt;&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    The side-dot jig is pretty simple... it&#39;s a carrier to mount the fingerboard and hold replaceable&#xA;    acrylic templates for different scale lengths. The acrylic templates are made on the laser and go&#xA;    pretty quick. The results were decent, but I would like to give it another go using real drill guides&#xA;    instead of the aluminum tube stock I had on hand. Overall it was a good experience as I am trying to&#xA;    streamline the process as much as possible for future instruments.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>2023 First Half Recap</title>
-      <link>/journal/2023/07/04/2023-first-half-recap/</link>
-      <pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/07/04/2023-first-half-recap/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    The &lt;a href=&#34;/journal/2023/06/30/may-june-2023-update/&#34;&gt;May and June Update&lt;/a&gt; ended up being so big that &#xA;    there wasn&#39;t much room left, but being that we&#39;re half way through 2023 I wanted to reflect a bit&#xA;    on the year so far. Just a little background, at the very start of 2022 I made the decision to really focus&#xA;    on getting back into luthiery. I had been playing with it since around 2018, but a lot of competing ideas&#xA;    meant there wasn&#39;t much forward progress. Starting in 2022 I made it a priority to really zero in on my most&#xA;    important goals and focus on those. That meant making some changes with my day job and family life in the&#xA;    hopes that it would allow me to focus a little more on guitars. The decision to start in again took&#xA;    me down a few paths as I had a lot to process around what I really wanted to do. One of those paths ended with&#xA;    me rebuilding the website that you&#39;re reading right now. That process led me to consider and document the parts&#xA;    of luthiery that are the most important to me. That in turn really guided my hand in the direction of the&#xA;    new SF3 I have been working on (very sparsely) for almost a year now. There are other paths still being worked down&#xA;    that I haven&#39;t yet shared, but hopefully as things progress I will have more to show in the future.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>May and June 2023 Update</title>
-      <link>/journal/2023/06/30/may-june-2023-update/</link>
-      <pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/06/30/may-june-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This journal was intended to be updated monthly, but here we are with back-to-back entries spanning &#xA;    two full months each. I should be back on the monthly schedule going forward. One more note before&#xA;    moving into the actual update... I had planned on attending the 2023 GAL Convention this upcoming week,&#xA;    but when I starting really looking at my current progress and funds, I decided it would be better to &#xA;    spend that time and money working on an actual guitar instead of going on a trip. It&#39;s a big bummer to&#xA;    miss it, but I am trying to stay as focused as I can on this project until I am done. I do hope to get&#xA;    out a bit more in the future though. I think my next oportunity will be Kauerfest at&#xA;    &lt;a href=&#34;https://www.kauerguitars.com&#34; target=&#34;_blank&#34;&gt;Kauer Guitars&lt;/a&gt; down in Elk Grove this September.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>March and April 2023 Update</title>
-      <link>/journal/2023/04/17/march-april-2023-update/</link>
-      <pubDate>Mon, 17 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/04/17/march-april-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    March started slow with sickness and bad weather, then ended with even more snow. Throughout the&#xA;    month I continued making progress on digitizing the SF3 design into 3D for future&#xA;    CAD/CAM options. For now I will be doing a lot of the work on this next SF3 by hand because&#xA;    I don&#39;t want to waste any of this good weather on the computer. Speaking of the new SF3, there&#xA;    is some new progress here and at the project page below. Just look at that one-piece claro walnut&#xA;    top!&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>February 2023 Update</title>
-      <link>/journal/2023/02/28/february-2023-update/</link>
-      <pubDate>Tue, 28 Feb 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/02/28/february-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    February started with a bang and ended with a whimper. All of January&#39;s forward progress &#xA;    carried over to the new month with several objects being modelled and machined. I refined the&#xA;    pickup cover design a bit and also moved into the recessed pickup rings. From there I made some&#xA;    good progress on a two-piece knob design. Here&#39;s a short video showing how quick you&#39;re able&#xA;    to take an idea from paper to a physical object with all these awesome modern tools.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>January 2023 Update</title>
-      <link>/journal/2023/01/31/january-2023-update/</link>
-      <pubDate>Tue, 31 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/01/31/january-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    January was a great month full of learning, and as a result some new progress was made on the next SF3! I&#39;ve&#xA;    wanted to learn 3D CAD/CAM for many years but have always been intimidated by the complexity. It was a great moment&#xA;    when I found out that I could do simple 2.5D CAD/CAM using Illustrator SVGs when I first got the CNC. Being able&#xA;    to work with software and concepts that I was already familiar with was great because it allowed me focused on &#xA;    the initial challenge of learning how to run a CNC and use basic CAD/CAM software. Slowly I&#39;ve come up against the&#xA;    limitations of this approach and my desire to learn 3D CAD/CAM had returned again and again.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>December 2022 Update</title>
-      <link>/journal/2022/12/30/december-2022-update/</link>
-      <pubDate>Fri, 30 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/12/30/december-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    The last few months of the year are always busy around here. Holidays, birthdays, anniversaries, school events, and &#xA;    end-of-year work always means there is no free time. It&#39;s been a great and full year for my family so I have no&#xA;    complaints, but I have not been able to touch anything guitar related in some time. I&#39;m coming into the New Year with&#xA;    even more focus than last year, so I&#39;m excited for the coming months. I had three main guitar goals for 2022, and while&#xA;    I was only able to complete one of them, I did make progress on all three. I&#39;m looking forward to taking that momentum&#xA;    into 2023. I will finish a new guitar this year, and hopefully even more than that.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>November 2022 Update</title>
-      <link>/journal/2022/11/21/november-2022-update/</link>
-      <pubDate>Mon, 21 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/11/21/november-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    Fall is upon us and another busy time of year has come again. I missed the October website update and November&#xA;    is almost over! In October my family got a new Great Dane puppy named Juno. For now she&#39;s a lot of work (and&#xA;    puppies can be quite annoying), but we&#39;re looking forward to her being a great companion to our older Dane,&#xA;    Freya. Lots of family joy celebrating the new crew member and learning how to best take care of her together.&#xA;    It&#39;s eaten up a lot of time but has been well worth it seeing my kids fall in love with her.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>September 2022 Update</title>
-      <link>/journal/2022/09/22/september-2022-update/</link>
-      <pubDate>Thu, 22 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/09/22/september-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    Just a quick update for September. I&#39;ve added a few new backlogged journal updates with more old Boogie&#xA;    photos as well as a very strange Atlansia instrument. Check those out here:&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    &lt;a href=&#34;/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/&#34;&gt;1994 Atlansia Solitaire Single String Bass&lt;/a&gt;&lt;br /&gt;&#xA;    &lt;a href=&#34;/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/&#34;&gt;Mesa Boogie Dual Rectifier Trem-o-verb Hardwood Combo&lt;/a&gt;&lt;br /&gt;&#xA;    &lt;a href=&#34;/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/&#34;&gt;Mesa Boogie Collection Odds and Ends&lt;/a&gt;&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    On the topic of the new SF3, it is moving along slowly but steadily. The plans are nearly done and I have&#xA;    made some solid progress in getting the new pickups all sorted and ready to start building. I&#39;ve selected&#xA;    the materials and purchased all the small parts required for the new pickup mounting design so that work will&#xA;    start soon.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1994 Atlansia Solitaire Single String Bass</title>
-      <link>/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/</link>
-      <pubDate>Wed, 21 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    As I mentioned on the &lt;a href=&#34;/inspiration/&#34;&gt;Inspiration&lt;/a&gt; page of this site, Atlansia has been one of my&#xA;    favorite builders for a long time. These instruments so rarely show up in the US that I didn&#39;t think long&#xA;    when I saw this one pop up for sale in Japan with US shipping as an option. Even with slow COVID shipping&#xA;    from Japan it was still worth it. I ordered it mostly to check out all the interesting features so I will&#xA;    likely move it along somewhat soon. In my rush to buy a real life Atlansia, I forgot that I am not much of&#xA;    a fretless bass player.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Collection Odds and Ends</title>
-      <link>/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/</link>
-      <pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    These are all the random Boogie photos that don&#39;t fit anywhere else. Lots of hardwood combos, Big Brothers,&#xA;    and Thieles... Oh my!&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>August 2022 Update</title>
-      <link>/journal/2022/08/31/august-2022-update/</link>
-      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/08/31/august-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    All things considered August was a good month on the guitar front. I started the month working&#xA;    on my first ever pedalboard. I have been collecting parts and planning for years but it&#39;s&#xA;    finally time to put it all together. Almost immediately I ran into shipping delays on some&#xA;    essential parts so the project is currently on hold, but I hope to finish the first version in&#xA;    September if there are no more delays.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>July 2022 Update</title>
-      <link>/journal/2022/07/06/july-2022-update/</link>
-      <pubDate>Wed, 06 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/07/06/july-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    For anyone paying attention, you probably noticed that June came and went without an update.&#xA;    The reason is pretty simple, I didn&#39;t really do anything guitar related in June.&#xA;    School ended and my kids started their summer break. I got on a plane for the first time&#xA;    in fifteen years and we all took a trip to Nashville and Atlanta. We had a lot of fun there,&#xA;    Nashville is an interesting place and there&#39;s lots of guitar content all over. Everywhere you&#xA;    look there&#39;s a Gibson Les Paul mural, or a Gibson Jumbo behind glass, or a Gibson F5 fountain,&#xA;    or a Gibson SG ceiling lamp. It&#39;s like dying and going to heaven, only to find out they&#xA;    only serve vanilla ice cream. That&#39;s no dig on vanilla ice cream or Gibson, but it&#39;s just&#xA;    not really my scene. The highlight for me was seeing whale sharks at the Georgia Aquarium,&#xA;    and more importantly, getting to catch up with my old friend and mentor,&#xA;    &lt;a href=&#34;https://www.instagram.com/k.butlerguitars&#34; target=&#34;_blank&#34;&gt;Kelly Butler&lt;/a&gt;. I live&#xA;    the life of a recluse under normal circumstances, but COVID-19 made that even worse. It was great&#xA;    to get away from home, see a new place, and visit with some old friends.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>May 2022 Update</title>
-      <link>/journal/2022/05/28/may-2022-update/</link>
-      <pubDate>Sat, 28 May 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/05/28/may-2022-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    Before I launched this new site in April my hope was I would be able to to make a new journal entry each&#xA;    week, but during the process of getting the site finished and released I realized once per month was much&#xA;    more likely. April was a busy month with &lt;a href=&#34;https://www.instagram.com/brianna_french_art/&#34;&#xA;    target=&#34;_blank&#34;&gt;my wife Brianna&lt;/a&gt; away most of the time working a new mural. May turned out to be just as&#xA;    busy with several small building projects, an overnight class field trip, and lots of other family, work, and&#xA;    house projects. So making updates throughout the month was not possible, but to make up for that I am doing this&#xA;    largish update with &lt;a href=&#34;/tags/may-2022-update/&#34;&gt;eight new entries&lt;/a&gt; now.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Custom Pickup for Christian Allen Luthiery</title>
-      <link>/journal/2022/05/24/custom-pickup-christian-allen-luthiery/</link>
-      <pubDate>Tue, 24 May 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/05/24/custom-pickup-christian-allen-luthiery/</guid>
-      <description>&lt;!-- &#34;2022/05/24/christian_2_plates.png&#34;, --&gt;&#xA; &lt;p class=&#34;g-0&#34;&gt;&#xA;    Christian is a great local luthier and fellow &lt;a href=&#34;https://roberto-venn.com&#34; target=&#34;_blank&#34;&gt;Roberto-Venn&lt;/a&gt;&#xA;    graduate. He&#39;s been building some really interesting instruments recently and this is the third custom&#xA;    pickup I&#39;ve made for him. For this project he needed a magnetic humbucking pickup to cover only three closely&#xA;    spaced strings.&#xA; &lt;/p&gt;&#xA; &lt;p class=&#34;g-0&#34;&gt;&#xA;     This post gives you an idea of how these projects can go. I recieve some basic dimensions from Christian,&#xA;     then digitize those in Adobe Illustrator. From there I can export to SVG for use in a really simple laser&#xA;     using K40 Whisperer. In this case we used Alnico 8 Rod Magnets for a little extra output as well as some&#xA;     threaded inserts to make for a really solid pickup. From there we go to Coilton the Accuwinder with some 42&#xA;     gauge wire. We went with about 8500 winds per coil for a total series output of about 6k ohms. Next is wax&#xA;     potting on the double boiler and then coil tape and assembly. The final product is a compact and solid&#xA;     pickup that should work well with the other elements being used on Christian&#39;s latest project.&#xA; &lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Website for 2022</title>
-      <link>/journal/2022/04/10/website-updates/</link>
-      <pubDate>Sun, 10 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/04/10/website-updates/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;   Hello! Thanks for reading this. Building a new website has been a long time coming. I guess you could&#xA;   think of it as a more serious step in my eventual return to lutherie. I&#39;ve been away&#xA;   from guitar building in any productive capacity since around 2008. I have worked on some projects since then,&#xA;   but not a lot since 2011. Around 2018 I was in therapy working through a particularly tough time in my&#xA;   life, and going through that process really reawakened the desire to build instruments again. I&#39;ve made some&#xA;   solid progress since then, learning the CNC and pickup making, but between my own mental illness and&#xA;   outside things like being busy with work and family (then COVID) I&#39;m still struggling.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Manifesto of an Electric Guitar Builder</title>
-      <link>/journal/2022/04/09/manifesto-of-an-electric-guitar-builder/</link>
-      <pubDate>Sat, 09 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/04/09/manifesto-of-an-electric-guitar-builder/</guid>
-      <description>&lt;p class=&#34;g-0 small&#34;&gt;&lt;em&gt;&#xA;   The &lt;a href=&#34;/journal/2022/04/02/the-handmade-question/&#34;&gt;previous entry&lt;/a&gt; in this&#xA;   &lt;a href=&#34;/philosophy/&#34;&gt;four part series&lt;/a&gt; found me questioning some long held beliefs around the value&#xA;   of handmade instruments and making the decision to use all the modern tools available to me. This final entry&#xA;   outlines some of the other important choices that help shape my instruments.&#xA;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;   There&#39;s a &lt;a href=&#34;https://agilemanifesto.org/&#34; target=&#34;_blank&#34;&gt;famous document&lt;/a&gt; in the software world that&#xA;   was authored and co-signed by many of the most influential developers in the country. It outlines what they&#xA;   believe are the most important elements when starting a new project. The thing I like about this document&#xA;   is the way in which they evaluate each point using comparison. Every line contains an item on the left and an&#xA;   item on the right. They consider the items on the left to be the more important focus, but make it clear that&#xA;   items on the right are still valuable.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Handmade Question</title>
-      <link>/journal/2022/04/02/the-handmade-question/</link>
-      <pubDate>Sat, 02 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/04/02/the-handmade-question/</guid>
-      <description>&lt;p class=&#34;g-0 small&#34;&gt;&lt;em&gt;&#xA;   The &lt;a href=&#34;/journal/2022/03/26/reconnecting-with-inspiration/&#34;&gt;previous entry&lt;/a&gt; in this&#xA;   &lt;a href=&#34;/philosophy/&#34;&gt;four part series&lt;/a&gt; found me reconnecting with the parts of lutherie that&#xA;   inspired me from the start and deciding to move forward with guitar building in ways I never considered.&#xA;   This entry is an extension of that reconsideration of all things held holy in guitar building.&#xA;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;   If you went back and looked at my first website from 2004, you&#39;d see I put a lot&#xA;   of emphasis on my instruments being handmade. The entire first run was about as handmade&#xA;   as you could be. I did use a lot of power tools, but very few templates of any kind. As time&#xA;   has gone on I see more and more value around precision, repeatability, and doing complex things&#xA;   in the most quick and efficient manner possible (at my budget). Having a machine that can do a&#xA;   better job than me at tasks I would consider menial, while at the same time being able to quickly&#xA;   iterate on new ideas, is a win on so many levels. At this point I don&#39;t see any glamour in making&#xA;   templates for different pickup routes, control layouts, bridge mounting holes or neck pockets by hand.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reconnecting With Inspiration</title>
-      <link>/journal/2022/03/26/reconnecting-with-inspiration/</link>
-      <pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/03/26/reconnecting-with-inspiration/</guid>
-      <description>&lt;p class=&#34;g-0 small&#34;&gt;&lt;em&gt;&#xA;   The &lt;a href=&#34;/journal/2022/03/19/the-golden-age-of-lutherie/&#34;&gt;previous entry&lt;/a&gt; in this&#xA;   &lt;a href=&#34;/philosophy/&#34;&gt;four part series&lt;/a&gt; found me questioning my place in the guitar world and eventually&#xA;   leaving to pursue other endeavors. We pick up almost ten years later when my therapist encouraged me to&#xA;   revisit lutherie looking for some long lost seeds of joy.&#xA;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;   I never really stopped thinking about guitars during the time I was away, but with work and family all I&#xA;   really had time for in the guitar world was thinking. Sadly most of that internal dialogue revolved around&#xA;   my failure to get enough traction to keep things going the first time around, but over time that has lessened&#xA;   and I can see the truth of the situation now. Going back to the prior entry, I spent a lot of time considering&#xA;   where I could potentially fit guitar building into my life and where my interests and goals might fit into the&#xA;   guitar market at large. Through research and careful consideration I slowly eliminated options until it didn&#39;t&#xA;   seem like guitar building was something I would return to at all.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Golden Age Of Lutherie</title>
-      <link>/journal/2022/03/19/the-golden-age-of-lutherie/</link>
-      <pubDate>Sat, 19 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/03/19/the-golden-age-of-lutherie/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;   We&#39;re living through what is often called &lt;em&gt;The Golden Age of Lutherie&lt;/em&gt;. Whereas in the past&#xA;   luthiers and large companies tended to guard their secrets, we&#39;ve seen an explosion&#xA;   of communication and information sharing that&#39;s raised the standard for modern instrument building.&#xA;   There are so many quality instruments being offered by so many great builders (both large and small)&#xA;   that the options are really overwhelming. Beyond all the familiar big names and the many popular&#xA;   smaller builders, the quality of instruments coming out of the East has been on the&#xA;   rise for the past 30 years as well. We&#39;re at a point now where you can basically name your price and&#xA;   still end up with multiple quality options for almost any kind of stringed instrument. The high-end&#xA;   of the market is still as amazing as ever, but the quality of instruments in the mid and bottom tiers&#xA;   are now much better.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Milkman 5W Half Pint Head with Mather Cab in Walnut </title>
-      <link>/journal/2022/02/07/milkman-half-pint-walnut-head-mather-cab/</link>
-      <pubDate>Mon, 07 Feb 2022 00:00:00 +0000</pubDate>
-      <guid>/journal/2022/02/07/milkman-half-pint-walnut-head-mather-cab/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    If you&#39;ve dug through the archived journal entries here or seen my&#xA;    &lt;a href=&#34;https://www.instagram.com/scott__french/&#34; target=&#34;_blank&#34;&gt;Instagram feed&lt;/a&gt; you know that I&#39;ve&#xA;    owned a lot of Mesa Boogie amps and cabs. I love the way they sound and love that they are made in California,&#xA;    but I always ran into two problems. One, they are universally very heavy amps. That&#39;s not a terrible thing if&#xA;    you want something really well made and road worthy, but my gear doesn&#39;t move around too much. And two, even with&#xA;    Simul-class down to 15w, the Mark Series amps are still so LOUD. That&#39;s a great thing if you are playing out, but&#xA;    for a bedroom player like myself it&#39;s tough to even get into the &lt;em&gt;Tone-Zone&amp;trade;&lt;/em&gt; without blowing out&#xA;    the windows. As a result I&#39;ve sold off pretty much all my Boogie gear. Just in time with Gibson getting involded.&#xA;    That left a hole that needed to be filled with something new.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Dual Rectifier Trem-o-verb 2x12 Hardwood &amp; Wicker Combo</title>
-      <link>/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/</link>
-      <pubDate>Mon, 09 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is an early Dual Rectifier in the Trem-o-verb trim. 100-watt combo with two 12&#34; Celestion Vintage&#xA;    30s. The cab is a beautiful hardwood... I believe it is Imbuia but there are no markings inside. The original&#xA;    grill was wheat, but I had Mesa Boogie build me a new one in wicker cane a few years back. Power tubes&#xA;    are a matched set of vintage Sylvania GC6L6s (STR-415).&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a weird one in that I&#39;ve never seen another hardwood Trem-o-verb head or combo. The 2x12&#34; combo combined&#xA;    with hardwood cabinet made for a VERY heavy amp. &#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Imbuia &amp; Wicker Thiele Compact Ported Cab</title>
-      <link>/journal/2021/01/04/mesa-boogie-thiele-imbuia-cabinet/</link>
-      <pubDate>Mon, 04 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>/journal/2021/01/04/mesa-boogie-thiele-imbuia-cabinet/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele with Electro-Voice EVM-12L from 1987. When&#xA;    you consider this thing is over 30 years old it is in pretty nice shape. It was made using amazing 13&#34; wide imbuia&#xA;    boards. Condition is pretty nice overall. There are dents and dings throughout, but overall it presents pretty well.&#xA;    Weight is 48lbs.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    I&#39;ve purchased this cab twice and both times it was poorly packaged. Both times the grill and baffle was damaged during&#xA;    shipping. Both times I fixed the damage before passing it along.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1999 Taylor/Klein Imbuia AB-2 Acoustic Bass Guitar</title>
-      <link>/journal/2019/09/22/1999-taylor-klein-ab-2-imbuia-acoustic-bass/</link>
-      <pubDate>Sun, 22 Sep 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/09/22/1999-taylor-klein-ab-2-imbuia-acoustic-bass/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    I picked this up recently after about 20 years of wanting one. It&#39;s absolutely the nicest acoustic bass guitar I have&#xA;    played... but after owning it for a few weeks I think it is actually a little too nice for me. Oddly enough after so&#xA;    long waiting I lucked into a&#xA;    good deal on an another one of these (AB-1) that needs some work. I am going to let this one go and keep the one that&#xA;    needs some work as I am more of a tweaker.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1976 Mesa Boogie Mark I Combo - Factory Upgraded Simul-class DRG</title>
-      <link>/journal/2019/04/14/padauk-mesa-boogie-mark-i-1976-drg/</link>
-      <pubDate>Sun, 14 Apr 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/04/14/padauk-mesa-boogie-mark-i-1976-drg/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a pretty special Mesa Boogie Mark I. It is an original Mark I, serial A802, and was made in late 1976. Just two&#xA;    amps before Keith Richard&#39;s legendary A804! This was originally a 100/60w amp, then factory upgraded to Simul-class in&#xA;    the mid eighties (transformer code is 1985). This upgrade work was confirmed to be factory performed when the amp was&#xA;    sent back to Mesa for a full service and cap job in April 2018. Surprisingly enough I was told this was not the only&#xA;    Mark I to be upgraded to Simul-class, but I have certainly never seen another. I&#39;d love to hear from anyone that has&#xA;    one, or any other weird/rare Mesa gear.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark IIB Coliseum Padauk Hardwood &amp; Wicker Big Brother</title>
-      <link>/journal/2019/04/14/padauk-mesa-boogie-iib-coliseum-big-brother/</link>
-      <pubDate>Sun, 14 Apr 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/04/14/padauk-mesa-boogie-iib-coliseum-big-brother/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a Mesa Boogie&#xA;    Mark IIB Coliseum, also known as the &#34;Series 300&#34;. It&#39;s a KG which mean switchable Coliseum 180-watt power section (K)&#xA;    and Graphic EQ (G) options are present. The speaker is an Electro-Voice EVM-15L. The included power tubes are very hard&#xA;    to find STR-415s as would have been included back in the 80s. Serial is K238.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    This amp was originally housed in a&#xA;    black bronco headshell, but was recently moved into this original Mesa Padauk hardwood &#34;Big Brother&#34; combo cab. These&#xA;    15&#34; hardwood combo cabinets are very hard to find so this is a pretty uncommon combination.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Hardwood &amp; Wicker Dual Rectifier Blue Angel 2x10&#34; Combo</title>
-      <link>/journal/2019/04/04/mesa-boogie-hardwood-dual-rectifier-blue-angel/</link>
-      <pubDate>Thu, 04 Apr 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/04/04/mesa-boogie-hardwood-dual-rectifier-blue-angel/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This Blue Angel combo is a really cool and very un-Mesa like amp. I don&#39;t think they ever made&#xA;    and another 2x10&#34; as far as I remember and to find one in hardwood was an amazing surprise. There are&#xA;    no markings inside, but if I had to guess I would say it is Imbuia. The power section of this amp &#xA;    mixing tube types with switchable combinations is also very strange and worth looking into if you&#39;re &#xA;    interested in something different for Mesa Boogie. This is 100% an amp I wish I would have held onto!&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark III / IIIC&#43; with 105PT &amp; STR-415/416 Imbuia</title>
-      <link>/journal/2019/03/29/mesa-boogie-mark-iiic-plus-drg-imbuia-combo/</link>
-      <pubDate>Fri, 29 Mar 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/03/29/mesa-boogie-mark-iiic-plus-drg-imbuia-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    If you&#39;re looking for the best possible Mark III then you can stop here, you&#39;ve found it.&#xA;    This is a 1985 Mesa Boogie Mark III. It&#39;s an early no-stripe version released just after the&#xA;    Mark IIC+, and being a transition model they share a few common elements. The 105 power&#xA;    transformer and heavier faceplate are carried over from the IIC+. This is a DRG, meaning&#xA;    Simul-class, Reverb, and Graphic EQ options. It also has an Electro Voice EVM-12L which was&#xA;    the premium speaker upgrade in 1985.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Thiele Ported Compact Cab in Imbuia Hardwood &amp; Wicker</title>
-      <link>/journal/2019/01/09/mesa-boogie-thiele-cabinet-imbuia/</link>
-      <pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/01/09/mesa-boogie-thiele-cabinet-imbuia/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele with EVM-12L from the Mark III era. When&#xA;    you consider this thing is around 30 years old it is in pretty nice shape. It was made using amazing 13&#34; wide&#xA;    imbuia boards. Condition is pretty nice overall. There are dents and dings throughout, and also some substantial&#xA;    scratches on top from amp feet. The speaker and it has a 1989 date code.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1994 Mesa Boogie Imbuia &amp; Wicker Half-Back Speaker Cab</title>
-      <link>/journal/2019/01/08/mesa-boogie-imbuia-half-back-cabinet/</link>
-      <pubDate>Tue, 08 Jan 2019 00:00:00 +0000</pubDate>
-      <guid>/journal/2019/01/08/mesa-boogie-imbuia-half-back-cabinet/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a beautiful hardwood &amp; wicker speaker cabinet from Mesa Engineering. It&#39;s a half-back with an EVM-12L from 1994.&#xA;    Between the year and the logo plate this looks like something that would have been bundled with a Mark IV. I can see&#xA;    from inside that at some point a speaker was rear mounted in this cab. Based on the foam left behind I would guess it&#xA;    was a C90. Around this time an EVM-12L would have the black sticker so this may be an older non-original speaker. It&#39;s&#xA;    still correct for a Boogie though and in many people&#39;s eyes better than a C90. The EVM-12L is front mounted as you&#39;d&#xA;    expect.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Coilton the Accuwinder CW-11B Coil Winding Machine</title>
-      <link>/journal/2018/11/18/accuwinder-pickup-winder/</link>
-      <pubDate>Sun, 18 Nov 2018 00:00:00 +0000</pubDate>
-      <guid>/journal/2018/11/18/accuwinder-pickup-winder/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This was a serendipitous find. Years ago my therapist suggested I spend more idle time in the evening without&#xA;    a digital device in front of me. It took a while before I gave it a fair shot, but upon trying it out&#xA;    my mind started filling up with new ideas almost immediately. Very quickly it became obvious I needed a pickup&#xA;    winder to start working through some of these ideas. I had looked at buying winders before but they always felt&#xA;    fairly expensive for the limited functionality. From there the obvious route seemed like building one, but I don&#39;t&#xA;    have a lot of free time these days. I checked eBay on a whim and found this crazy old coil winding&#xA;    machine recently listed. I feel very lucky because I&#39;ve never seen another listed for sale. It wasn&#39;t cheap, but&#xA;    I still consider it an amazing deal when compared to the pickup winders you see available at luthiery supply shops.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1990 Boire Warwick Dolphin Pro I Bass</title>
-      <link>/journal/2018/05/09/boire-warwick-dolphin-pro-1-bass/</link>
-      <pubDate>Wed, 09 May 2018 00:00:00 +0000</pubDate>
-      <guid>/journal/2018/05/09/boire-warwick-dolphin-pro-1-bass/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;   This is a no-compromise early Warwick Dolphin Pro I with all the best features. Being a 1990 it&#39;s still in the Warwick&#xA;   &#34;handmade&#34; era. It has the coveted Boire Rosewood body instead of the later Ovangkol. Bartolini J+MM Pickups and&#xA;   2-Band Pre-amp instead of later MEC. Satin Chrome (also called titanium or platinum) hardware including Schaller strap&#xA;   locks. 7-piece Wenge/Zebrano neck WITHOUT the volute like the later Dolphins. No modifications, missing pieces, or weird&#xA;   custom features. If you had to come up with a definition for the perfect early Dolphin, this would be it.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Padauk &amp; Wicker Half-Back Speaker Cabinet</title>
-      <link>/journal/2017/12/24/mesa-boogie-padauk-half-back-cabinet/</link>
-      <pubDate>Sun, 24 Dec 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/12/24/mesa-boogie-padauk-half-back-cabinet/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a beautiful Mesa speaker cabinet, a vintage hardwood &amp; wicker half-back with original EVM-12L from the early 80s.&#xA;    When you consider this thing is around 35 years old it is in almost perfect shape. It was made using amazing 11&#34; wide&#xA;    boards. Based on the grain and era I think this may be padauk. There are no factory markings inside the cab but based on&#xA;    the logo plate and jack mount it looks to be from the Mark II/IIB/IIC/IIC+ era.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Imbuia Hardwood &amp; Wicker Thiele Ported Compact Cab</title>
-      <link>/journal/2017/11/25/mesa-boogie-imbuia-thiele-ported-cab/</link>
-      <pubDate>Sat, 25 Nov 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/11/25/mesa-boogie-imbuia-thiele-ported-cab/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele compact cab with the original EVM-12L. This one&#xA;    is in Imbuia and the figure is gorgeous. Judging from the logo plate and jack style I would guess this is from the mid&#xA;    to late eighties.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    The condition is solid, but a little rough around the edges. Someone definitely loved this cab and got a lot of use out&#xA;    of it. There are a good amount of dents and dings as shown in the photos. That all being said, you usually only see one&#xA;    or two of these go up for sale online every year, so finding one at all is a rare event.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark IIC&#43; Simul-Class, GEQ, Hardwood Medium Head</title>
-      <link>/journal/2017/09/06/mesa-boogie-mark-iic-plus-head/</link>
-      <pubDate>Wed, 06 Sep 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/09/06/mesa-boogie-mark-iic-plus-head/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a holy grail kind of amp on multiple fronts. IIC+/Simul-Class/GEQ is the most desired vintage Boogie by far, and&#xA;    for the hardwood fans these medium head shells in hardwood/wicker are almost never to be found, and the 415/416 power&#xA;    tube combo is the best for vintage Simul-Class Boogies. STR-415s are not common, but STR-416s have become VERY rare. On&#xA;    top of that, we have all the original paperwork. The tubes are tested and matching.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Lone Star Special Tasmanian Blackwood Hardwood Combo</title>
-      <link>/journal/2017/09/04/tasmanian-blackwood-mesa-boogie-lone-star-special/</link>
-      <pubDate>Mon, 04 Sep 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/09/04/tasmanian-blackwood-mesa-boogie-lone-star-special/</guid>
-      <description>This Mesa Boogie Lone Star Special features a fairly uncommon Tasmanian Blackwood hardwood combo cabinet.&#xA;Lots of tonal options and the great MC-90 speaker. Another one that got away but you can&#39;t keep them all.</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark III Black Stripe DRG Imbuia Combo</title>
-      <link>/journal/2017/09/03/mesa-boogie-mark-iii-black-stripe-drg-imbuia-combo/</link>
-      <pubDate>Sun, 03 Sep 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/09/03/mesa-boogie-mark-iii-black-stripe-drg-imbuia-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a 1985 MESA/Boogie Mark III Combo. It is a DRG model, which means Simul-Class power section,&#xA;    Reverb, and Graphic EQ. This is a black/no-stripe revision which is the first of the Mark IIIs. Some&#xA;    early black/no-stripe examples share several features with the Mark IIC+. First, this amp has the&#xA;    early-style etched face plate where all the lines and text are metal instead of white paint. These&#xA;    hold up a lot better than the painted face plates. This also has the 105 power transformer commonly&#xA;    found on the Simul-Class IIC+. I&#39;m including four matching USA Made Mesa STR-415 power tubes which&#xA;    are the best option for amps with the 105PT. These are the tubes these amps were originally designed&#xA;    alongside. The cabinet is made from Imbuia and it has a wicker grill. The speaker is an Electro-Voice&#xA;    EVM-12L which is the most popular option for these amps.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark III/IIC&#43; Red Stripe Head, Simul-Class, GEQ</title>
-      <link>/journal/2017/05/20/mesa-boogie-mark-iii-c-plus-head-drg/</link>
-      <pubDate>Sat, 20 May 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/05/20/mesa-boogie-mark-iii-c-plus-head-drg/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a 1987 Mesa&#xA;    Boogie Mark III Head. It&#39;s the Red Stripe version. It&#39;s fully loaded with Graphic EQ, Reverb, and Simul-class. It&#39;s also&#xA;    fully loaded in that it has the IIC+/III+ Upgrade, Reverb Fix, R2 Volume Mod, and a Triode/Pentode switch which you&#xA;    don&#39;t often see on these. That is just about every feature you can expect to find on a Mark III. On top of that, it&#xA;    comes in a beautiful Hardwood and Wicker headshell. On top of THAT, it has a full set of Winged &#34;C&#34; power tubes. There&#xA;    is not much else to look for. Even though I do&#xA;    not have the original documentation, I was able to confirm with Mesa directly that they did all the modifications to&#xA;    this amp.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark III Blue Stripe DRG Imbuia Combo</title>
-      <link>/journal/2017/03/14/mesa-boogie-mark-iii-blue-stripe-drg-imbuia-combo/</link>
-      <pubDate>Tue, 14 Mar 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/03/14/mesa-boogie-mark-iii-blue-stripe-drg-imbuia-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    You&#39;re looking at a 1988 Mesa Boogie Mark III Blue Stripe Combo. It is a DRG, meaning&#xA;    Simul-class power, Reverb, and Graphic EQ. It also has an Electro-Voice EVM-12L 12&#34; speaker.&#xA;    The cabinet is unmarked, but it looks like other cabinets I&#39;ve had that were marked Imbuia.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is basically a fully loaded Mark III with all the preferred features. On top of all&#xA;    that, it already has the factory R2 volume mod and reverb fix.&#xA;    The amp/chassis is very clean. The cab does show some wear, but considering its age it is&#xA;    still in beautiful shape. Very dark wood, but gorgeous figure hidden in there.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Hardwood &amp; Wicker Mark IIC Combo</title>
-      <link>/journal/2017/01/17/mesa-boogie-hardwood-wicker-mark-iic-combo/</link>
-      <pubDate>Tue, 17 Jan 2017 00:00:00 +0000</pubDate>
-      <guid>/journal/2017/01/17/mesa-boogie-hardwood-wicker-mark-iic-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a very clean Mark IIC in its original hardwood &amp; wicker cabinet. It&#39;s a 60 watt model&#xA;    with reverb. The speaker is a Mesa/Celestion Black Shadow MC-90. I am not sure the wood species,&#xA;    but it does seem to fit in with other hardwood Mark series amps of this era. My guess would be&#xA;    padauk.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    When I purchased this amp I was told it had a recent service/cleaning including new caps and power&#xA;    cord. An &#34;OEM&#34; Howard Industries cooling fan has also been added. I have not confirmed any of the&#xA;    service but the amp does seem to be in good shape.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Mark III Purple Stripe DRG Imbuia Combo</title>
-      <link>/journal/2016/10/20/mesa-boogie-mark-iii-purple-stripe-drg-imbuia-combo/</link>
-      <pubDate>Thu, 20 Oct 2016 00:00:00 +0000</pubDate>
-      <guid>/journal/2016/10/20/mesa-boogie-mark-iii-purple-stripe-drg-imbuia-combo/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This is a 1986 Mesa Boogie Mark III Purple Stripe Combo in Imbuya and Wicker. As far as I know&#xA;    this amp is 100% original.&#xA;    Features include Graphic EQ, Reverb, and Simul-Class which would make this a DRG. Also includes&#xA;    the iconic Electro Voice EVM-12L speaker. Chassis mount is SUS-4. Original vinyl cover is quite&#xA;    worn out. Does the job but doesn&#39;t look very good.&#xA;&lt;/p&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;    You can judge the condition for yourself based on the photos. The imbuya cab I would rate as &#34;good&#34;.&#xA;    The face and top are pretty clean but the back has some big bumps. The amp itself is super clean with&#xA;    an unblemished face, clean transformer and heat sink, all slider knobs in place, etc. As far as I&#xA;    understand it has not been modded, restored, or serviced any time recently.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>1981 Imbuia Hardwood &amp; Wicker Mesa Boogie Mark IIB Combo Amp</title>
-      <link>/journal/2016/08/26/padauk-mesa-boogie-mark-iib/</link>
-      <pubDate>Fri, 26 Aug 2016 00:00:00 +0000</pubDate>
-      <guid>/journal/2016/08/26/padauk-mesa-boogie-mark-iib/</guid>
-      <description>This is a beautiful 1981 Mesa Boogie Mark IIB combo. As far as I know/understand this amp is in completetly original.&#xA;It is in very nice condition, especially when you consider it is 35&#xA;years old. I contacted Mesa Boogie support and they think this cabinet is made from imbuya. That seems to be par for the&#xA;course for this era, but this certainly has more contrast in the grain than a lot of others I have seen listed as&#xA;imbuya. This is a 100/60 model with reverb and graphic EQ. Comes with original/period correct JBL E120. Very nice all&#xA;around, everything works. I played with it for about 45 minutes the other night, and the only bad thing I can say is the&#xA;cooling fan is a little noisy. If you&#39;re playing at any kind of volume that isn&#39;t an issue. I&#39;ve seen the same thing&#xA;with other Mark series amps in the past. I think it is just how it goes with these.</description>
-    </item>
-    <item>
-      <title>Mesa Boogie Padauk Hardwood &amp; Wicker Thiele Ported Cab Set</title>
-      <link>/journal/2016/08/26/padauk-mesa-boogie-thiele/</link>
-      <pubDate>Fri, 26 Aug 2016 00:00:00 +0000</pubDate>
-      <guid>/journal/2016/08/26/padauk-mesa-boogie-thiele/</guid>
-      <description>This is the Holy Grail of Mesa cabs, a vintage hardwood &amp;amp; wicker Thiele with original EVM-12L from 1986. When you&#xA;consider this thing is around 30 years old it is in great shape. It was made using amazing 13&#34; wide padauk boards. The&#xA;condition is pretty good, but all the patina is also perfect to match a Mark head or combo from the era. I have&#xA;been looking for one of these for quite a while and was lucky enough to find an original matching pair. I wish I &#xA;would have kept them!</description>
-    </item>
-    <item>
-      <title>1993 Imbuia Hardwood &amp; Wicker Mesa Boogie Mark IV Compact Combo</title>
-      <link>/journal/2014/12/07/imbuia-mesa-boogie-mark-iv/</link>
-      <pubDate>Sun, 07 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>/journal/2014/12/07/imbuia-mesa-boogie-mark-iv/</guid>
-      <description>Here is a beautiful Mark IV from 1993. This is the &#34;A&#34; version which can be distinguished by the attached power cord and lack of foot switchable reverb.&#xA;The upside to the &#34;A&#34; version amps is the lead&#xA;channel voicing is closer to the original IIC+. This is a imbuia wood cabinet with wicker grill and it is the &#34;compact&#34;&#xA;cab size. The great looks and small size makes for a perfect living room combo. Don&#39;t take that to mean it isn&#39;t a great&#xA;sounding amp as well, it&#39;s amazing. It also has the volume to gig with no problem. This Mark IV originally came with an&#xA;Electro-Voice EVM12L which I found to be pretty sterile in the open back combo. I replaced it with a &#34;vintage&#34; Black&#xA;Shadow Celestion MC-90. The Celestion meets the wattage requirements but has much more guitar character than the&#xA;EVM-12L, which is more of a sound reinforcement speaker. I recently went through the amp, cleaned it, replaced the&#xA;reverb&#xA;tank with an OEM Mesa model, and replaced the&#xA;speaker. It is ready to rock. This amp really has it all in a tiny package... tone for days, tons of flexibility and lots&#xA;of power.</description>
-    </item>
-    <item>
-      <title>SF3co: Eco Friendly Guitar</title>
-      <link>/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/</link>
-      <pubDate>Sun, 07 Nov 2010 00:00:00 +0000</pubDate>
-      <guid>/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/</guid>
-      <description>&lt;figure class=&#34;text-end&#34;&gt;&#xA;  &lt;blockquote class=&#34;blockquote&#34;&gt;&#xA;    &lt;p class=&#34;pink light-quote&#34;&gt;&lt;em&gt;The most important thing to do in your life is to not interfere with&#xA;      somebody else&#39;s life.&lt;/em&gt;&lt;/p&gt;&#xA;  &lt;/blockquote&gt;&#xA;  &lt;figcaption class=&#34;blockquote-footer&#34;&gt;&#xA;    Frank Zappa&#xA;  &lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;  I doubt Zappa had any kind of ecological issues in mind when he said this but I&#39;ll happily quote one of my heroes when&#xA;  his words sum up my feelings so perfectly.&#xA;&lt;/p&gt;&#xA;&lt;h5 class=&#34;mt-3 g-0 pink&#34;&gt;Background: The Problem&lt;/h5&gt;&#xA;&lt;hr class=&#34;my-1 w-100&#34; /&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;  When I first became interested in guitars and music I had no idea where the materials for new instruments came from or&#xA;  who made them. I was 12 at the time and my father had been playing guitar all of my life. I started playing and&#xA;  continued for many years without thinking much about how these instruments came to be. Even when my interest piqued and&#xA;  I decided to start building there still wasn&#39;t much thought about the social or ecological impact of a new guitar.&#xA;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Journal on Scott French</title><link>/journal/</link><description>Recent content in Journal on Scott French</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 31 Dec 2023 00:00:00 +0000</lastBuildDate><atom:link href="/journal/index.xml" rel="self" type="application/rss+xml"/><item><title>2023 Year End Update</title><link>/journal/2023/12/31/2023-year-end-update/</link><pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate><guid>/journal/2023/12/31/2023-year-end-update/</guid><description>&lt;p class="g-0"&gt;
+ In October I lost the thread on my guitar projects. In September school really starts getting going for my kids.
+ In early October we have my son's birthday, then my wife's birthday. Then a family camping trip, then Halloween,
+ Thanksgiving, colder weather, and a big, slow, frustrating project at work. Then weeks of holiday prep, family
+ Christmas, and finally the New Year. I lost the thread! It's happened around late fall many times in past years,
+ but it was a especially frustrating this time because in 2023 I had been making very stead progress.
+&lt;/p&gt;</description></item><item><title>Kauerfest 2023</title><link>/journal/2023/10/16/kauerfest-2023/</link><pubDate>Mon, 16 Oct 2023 00:00:00 +0000</pubDate><guid>/journal/2023/10/16/kauerfest-2023/</guid><description>&lt;p class="g-0"&gt;
+ I had a fun day down at &lt;a href="https://www.kauerguitars.com" target="_blank"&gt;Kauer Guitars&lt;/a&gt;' Kauerfest 2023 on the 16th.
+ I met some cool people and there were many nice guitars. Above all it's always very interesting to get a look
+ inside someone's production and see how they do things. It's been really cool watching Kauer grow and gain a
+ large following. I could see many people there were very invested in Doug's instruments and community which
+ was very impressive and inspiring. It was also great to meet a few of Kauer's very talented employees. It was
+ obvious how much buy-in and pride they had in working there.
+&lt;/p&gt;</description></item><item><title>October 2023 Update</title><link>/journal/2023/10/10/october-2023-update/</link><pubDate>Tue, 10 Oct 2023 00:00:00 +0000</pubDate><guid>/journal/2023/10/10/october-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ I had my toes in the DIY/maker scene as 3D printers were starting to get popular a few years back
+ and often thought about how they could be used for guitar building. Over and over again I came to
+ the conclusion that there wasn't a place on a guitar that I would want to use a 3D printed part, and
+ for the most part I still feel the same way. Over time I have definitely been moving away from using
+ most kinds of plastic on my instruments if possible. I know 3D printed metal is becoming popular,
+ but that's beyond the scope of a home user like myself for now. 
+&lt;/p&gt;</description></item><item><title>September 2023 Update</title><link>/journal/2023/10/07/september-2023-update/</link><pubDate>Sat, 07 Oct 2023 00:00:00 +0000</pubDate><guid>/journal/2023/10/07/september-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ September brought along some interesting new things. I made the first two versions of this combination
+ recessed side jack. The idea here is that this is overly thick, so when it gets recessed into the side
+ of the guitar there should be enough material proud of the edge that it can be machined down to match
+ the curve of the body and still have everything tucked up inside. These versions are a little bigger
+ than they need to be so I'll have to make some updates. I did decide I want to go with the scalloped
+ side walls instead of straight walls so the last photo here is closer to what the final version
+ will be.
+&lt;/p&gt;</description></item><item><title>August 2023 Update</title><link>/journal/2023/08/31/august-2023-update/</link><pubDate>Thu, 31 Aug 2023 00:00:00 +0000</pubDate><guid>/journal/2023/08/31/august-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ Lots of great progress on the new SF3 body this month. Things started strong by finishing the top
+ carving over the course of a few days. This is a spot I was a bit stuck on mentally as there are so
+ many different ways to go about it, but in the end I think it turned out pretty well. Check out the
+ close to final version below.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ &lt;a href="/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/"&gt;&lt;i class="bi bi-tools me-1"&gt;&lt;/i&gt;Chambered
+ Claro Walnut SF3 Carve Top Guitar&lt;/a&gt;
+&lt;/p&gt;</description></item><item><title>July 2023 Update</title><link>/journal/2023/07/31/july-2023-update/</link><pubDate>Mon, 31 Jul 2023 00:00:00 +0000</pubDate><guid>/journal/2023/07/31/july-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ July came and went in a flash. At the start of the month I spent some time building a flexible
+ side-dot drilling jig and toward the end of the month I started roughing out the neck heel and
+ headstock. More photos of the progress at the instrument page below.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ &lt;a href="/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/"&gt;&lt;i class="bi bi-tools me-1"&gt;&lt;/i&gt;Chambered
+ Claro Walnut SF3 Carve Top Guitar&lt;/a&gt;
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ The side-dot jig is pretty simple... it's a carrier to mount the fingerboard and hold replaceable
+ acrylic templates for different scale lengths. The acrylic templates are made on the laser and go
+ pretty quick. The results were decent, but I would like to give it another go using real drill guides
+ instead of the aluminum tube stock I had on hand. Overall it was a good experience as I am trying to
+ streamline the process as much as possible for future instruments.
+&lt;/p&gt;</description></item><item><title>2023 First Half Recap</title><link>/journal/2023/07/04/2023-first-half-recap/</link><pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate><guid>/journal/2023/07/04/2023-first-half-recap/</guid><description>&lt;p class="g-0"&gt;
+ The &lt;a href="/journal/2023/06/30/may-june-2023-update/"&gt;May and June Update&lt;/a&gt; ended up being so big that 
+ there wasn't much room left, but being that we're half way through 2023 I wanted to reflect a bit
+ on the year so far. Just a little background, at the very start of 2022 I made the decision to really focus
+ on getting back into luthiery. I had been playing with it since around 2018, but a lot of competing ideas
+ meant there wasn't much forward progress. Starting in 2022 I made it a priority to really zero in on my most
+ important goals and focus on those. That meant making some changes with my day job and family life in the
+ hopes that it would allow me to focus a little more on guitars. The decision to start in again took
+ me down a few paths as I had a lot to process around what I really wanted to do. One of those paths ended with
+ me rebuilding the website that you're reading right now. That process led me to consider and document the parts
+ of luthiery that are the most important to me. That in turn really guided my hand in the direction of the
+ new SF3 I have been working on (very sparsely) for almost a year now. There are other paths still being worked down
+ that I haven't yet shared, but hopefully as things progress I will have more to show in the future.
+&lt;/p&gt;</description></item><item><title>May and June 2023 Update</title><link>/journal/2023/06/30/may-june-2023-update/</link><pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate><guid>/journal/2023/06/30/may-june-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ This journal was intended to be updated monthly, but here we are with back-to-back entries spanning 
+ two full months each. I should be back on the monthly schedule going forward. One more note before
+ moving into the actual update... I had planned on attending the 2023 GAL Convention this upcoming week,
+ but when I starting really looking at my current progress and funds, I decided it would be better to 
+ spend that time and money working on an actual guitar instead of going on a trip. It's a big bummer to
+ miss it, but I am trying to stay as focused as I can on this project until I am done. I do hope to get
+ out a bit more in the future though. I think my next oportunity will be Kauerfest at
+ &lt;a href="https://www.kauerguitars.com" target="_blank"&gt;Kauer Guitars&lt;/a&gt; down in Elk Grove this September.
+&lt;/p&gt;</description></item><item><title>March and April 2023 Update</title><link>/journal/2023/04/17/march-april-2023-update/</link><pubDate>Mon, 17 Apr 2023 00:00:00 +0000</pubDate><guid>/journal/2023/04/17/march-april-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ March started slow with sickness and bad weather, then ended with even more snow. Throughout the
+ month I continued making progress on digitizing the SF3 design into 3D for future
+ CAD/CAM options. For now I will be doing a lot of the work on this next SF3 by hand because
+ I don't want to waste any of this good weather on the computer. Speaking of the new SF3, there
+ is some new progress here and at the project page below. Just look at that one-piece claro walnut
+ top!
+&lt;/p&gt;</description></item><item><title>February 2023 Update</title><link>/journal/2023/02/28/february-2023-update/</link><pubDate>Tue, 28 Feb 2023 00:00:00 +0000</pubDate><guid>/journal/2023/02/28/february-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ February started with a bang and ended with a whimper. All of January's forward progress 
+ carried over to the new month with several objects being modelled and machined. I refined the
+ pickup cover design a bit and also moved into the recessed pickup rings. From there I made some
+ good progress on a two-piece knob design. Here's a short video showing how quick you're able
+ to take an idea from paper to a physical object with all these awesome modern tools.
+&lt;/p&gt;</description></item><item><title>January 2023 Update</title><link>/journal/2023/01/31/january-2023-update/</link><pubDate>Tue, 31 Jan 2023 00:00:00 +0000</pubDate><guid>/journal/2023/01/31/january-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ January was a great month full of learning, and as a result some new progress was made on the next SF3! I've
+ wanted to learn 3D CAD/CAM for many years but have always been intimidated by the complexity. It was a great moment
+ when I found out that I could do simple 2.5D CAD/CAM using Illustrator SVGs when I first got the CNC. Being able
+ to work with software and concepts that I was already familiar with was great because it allowed me focused on 
+ the initial challenge of learning how to run a CNC and use basic CAD/CAM software. Slowly I've come up against the
+ limitations of this approach and my desire to learn 3D CAD/CAM had returned again and again.
+&lt;/p&gt;</description></item><item><title>December 2022 Update</title><link>/journal/2022/12/30/december-2022-update/</link><pubDate>Fri, 30 Dec 2022 00:00:00 +0000</pubDate><guid>/journal/2022/12/30/december-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ The last few months of the year are always busy around here. Holidays, birthdays, anniversaries, school events, and 
+ end-of-year work always means there is no free time. It's been a great and full year for my family so I have no
+ complaints, but I have not been able to touch anything guitar related in some time. I'm coming into the New Year with
+ even more focus than last year, so I'm excited for the coming months. I had three main guitar goals for 2022, and while
+ I was only able to complete one of them, I did make progress on all three. I'm looking forward to taking that momentum
+ into 2023. I will finish a new guitar this year, and hopefully even more than that.
+&lt;/p&gt;</description></item><item><title>November 2022 Update</title><link>/journal/2022/11/21/november-2022-update/</link><pubDate>Mon, 21 Nov 2022 00:00:00 +0000</pubDate><guid>/journal/2022/11/21/november-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ Fall is upon us and another busy time of year has come again. I missed the October website update and November
+ is almost over! In October my family got a new Great Dane puppy named Juno. For now she's a lot of work (and
+ puppies can be quite annoying), but we're looking forward to her being a great companion to our older Dane,
+ Freya. Lots of family joy celebrating the new crew member and learning how to best take care of her together.
+ It's eaten up a lot of time but has been well worth it seeing my kids fall in love with her.
+&lt;/p&gt;</description></item><item><title>September 2022 Update</title><link>/journal/2022/09/22/september-2022-update/</link><pubDate>Thu, 22 Sep 2022 00:00:00 +0000</pubDate><guid>/journal/2022/09/22/september-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ Just a quick update for September. I've added a few new backlogged journal updates with more old Boogie
+ photos as well as a very strange Atlansia instrument. Check those out here:
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ &lt;a href="/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/"&gt;1994 Atlansia Solitaire Single String Bass&lt;/a&gt;&lt;br /&gt;
+ &lt;a href="/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/"&gt;Mesa Boogie Dual Rectifier Trem-o-verb Hardwood Combo&lt;/a&gt;&lt;br /&gt;
+ &lt;a href="/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/"&gt;Mesa Boogie Collection Odds and Ends&lt;/a&gt;
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ On the topic of the new SF3, it is moving along slowly but steadily. The plans are nearly done and I have
+ made some solid progress in getting the new pickups all sorted and ready to start building. I've selected
+ the materials and purchased all the small parts required for the new pickup mounting design so that work will
+ start soon.
+&lt;/p&gt;</description></item><item><title>1994 Atlansia Solitaire Single String Bass</title><link>/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/</link><pubDate>Wed, 21 Sep 2022 00:00:00 +0000</pubDate><guid>/journal/2022/09/21/1994-atlansia-solitaire-single-string-bass/</guid><description>&lt;p class="g-0"&gt;
+ As I mentioned on the &lt;a href="/inspiration/"&gt;Inspiration&lt;/a&gt; page of this site, Atlansia has been one of my
+ favorite builders for a long time. These instruments so rarely show up in the US that I didn't think long
+ when I saw this one pop up for sale in Japan with US shipping as an option. Even with slow COVID shipping
+ from Japan it was still worth it. I ordered it mostly to check out all the interesting features so I will
+ likely move it along somewhat soon. In my rush to buy a real life Atlansia, I forgot that I am not much of
+ a fretless bass player.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Collection Odds and Ends</title><link>/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/</link><pubDate>Thu, 15 Sep 2022 00:00:00 +0000</pubDate><guid>/journal/2022/09/15/mesa-boogie-collection-odds-and-ends/</guid><description>&lt;p class="g-0"&gt;
+ These are all the random Boogie photos that don't fit anywhere else. Lots of hardwood combos, Big Brothers,
+ and Thieles... Oh my!
+&lt;/p&gt;</description></item><item><title>August 2022 Update</title><link>/journal/2022/08/31/august-2022-update/</link><pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate><guid>/journal/2022/08/31/august-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ All things considered August was a good month on the guitar front. I started the month working
+ on my first ever pedalboard. I have been collecting parts and planning for years but it's
+ finally time to put it all together. Almost immediately I ran into shipping delays on some
+ essential parts so the project is currently on hold, but I hope to finish the first version in
+ September if there are no more delays.
+&lt;/p&gt;</description></item><item><title>July 2022 Update</title><link>/journal/2022/07/06/july-2022-update/</link><pubDate>Wed, 06 Jul 2022 00:00:00 +0000</pubDate><guid>/journal/2022/07/06/july-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ For anyone paying attention, you probably noticed that June came and went without an update.
+ The reason is pretty simple, I didn't really do anything guitar related in June.
+ School ended and my kids started their summer break. I got on a plane for the first time
+ in fifteen years and we all took a trip to Nashville and Atlanta. We had a lot of fun there,
+ Nashville is an interesting place and there's lots of guitar content all over. Everywhere you
+ look there's a Gibson Les Paul mural, or a Gibson Jumbo behind glass, or a Gibson F5 fountain,
+ or a Gibson SG ceiling lamp. It's like dying and going to heaven, only to find out they
+ only serve vanilla ice cream. That's no dig on vanilla ice cream or Gibson, but it's just
+ not really my scene. The highlight for me was seeing whale sharks at the Georgia Aquarium,
+ and more importantly, getting to catch up with my old friend and mentor,
+ &lt;a href="https://www.instagram.com/k.butlerguitars" target="_blank"&gt;Kelly Butler&lt;/a&gt;. I live
+ the life of a recluse under normal circumstances, but COVID-19 made that even worse. It was great
+ to get away from home, see a new place, and visit with some old friends.
+&lt;/p&gt;</description></item><item><title>May 2022 Update</title><link>/journal/2022/05/28/may-2022-update/</link><pubDate>Sat, 28 May 2022 00:00:00 +0000</pubDate><guid>/journal/2022/05/28/may-2022-update/</guid><description>&lt;p class="g-0"&gt;
+ Before I launched this new site in April my hope was I would be able to to make a new journal entry each
+ week, but during the process of getting the site finished and released I realized once per month was much
+ more likely. April was a busy month with &lt;a href="https://www.instagram.com/brianna_french_art/"
+ target="_blank"&gt;my wife Brianna&lt;/a&gt; away most of the time working a new mural. May turned out to be just as
+ busy with several small building projects, an overnight class field trip, and lots of other family, work, and
+ house projects. So making updates throughout the month was not possible, but to make up for that I am doing this
+ largish update with &lt;a href="/tags/may-2022-update/"&gt;eight new entries&lt;/a&gt; now.
+&lt;/p&gt;</description></item><item><title>Custom Pickup for Christian Allen Luthiery</title><link>/journal/2022/05/24/custom-pickup-christian-allen-luthiery/</link><pubDate>Tue, 24 May 2022 00:00:00 +0000</pubDate><guid>/journal/2022/05/24/custom-pickup-christian-allen-luthiery/</guid><description>&lt;!-- "2022/05/24/christian_2_plates.png", --&gt;
+ &lt;p class="g-0"&gt;
+ Christian is a great local luthier and fellow &lt;a href="https://roberto-venn.com" target="_blank"&gt;Roberto-Venn&lt;/a&gt;
+ graduate. He's been building some really interesting instruments recently and this is the third custom
+ pickup I've made for him. For this project he needed a magnetic humbucking pickup to cover only three closely
+ spaced strings.
+ &lt;/p&gt;
+ &lt;p class="g-0"&gt;
+ This post gives you an idea of how these projects can go. I recieve some basic dimensions from Christian,
+ then digitize those in Adobe Illustrator. From there I can export to SVG for use in a really simple laser
+ using K40 Whisperer. In this case we used Alnico 8 Rod Magnets for a little extra output as well as some
+ threaded inserts to make for a really solid pickup. From there we go to Coilton the Accuwinder with some 42
+ gauge wire. We went with about 8500 winds per coil for a total series output of about 6k ohms. Next is wax
+ potting on the double boiler and then coil tape and assembly. The final product is a compact and solid
+ pickup that should work well with the other elements being used on Christian's latest project.
+ &lt;/p&gt;</description></item><item><title>New Website for 2022</title><link>/journal/2022/04/10/website-updates/</link><pubDate>Sun, 10 Apr 2022 00:00:00 +0000</pubDate><guid>/journal/2022/04/10/website-updates/</guid><description>&lt;p class="g-0"&gt;
+ Hello! Thanks for reading this. Building a new website has been a long time coming. I guess you could
+ think of it as a more serious step in my eventual return to lutherie. I've been away
+ from guitar building in any productive capacity since around 2008. I have worked on some projects since then,
+ but not a lot since 2011. Around 2018 I was in therapy working through a particularly tough time in my
+ life, and going through that process really reawakened the desire to build instruments again. I've made some
+ solid progress since then, learning the CNC and pickup making, but between my own mental illness and
+ outside things like being busy with work and family (then COVID) I'm still struggling.
+&lt;/p&gt;</description></item><item><title>Manifesto of an Electric Guitar Builder</title><link>/journal/2022/04/09/manifesto-of-an-electric-guitar-builder/</link><pubDate>Sat, 09 Apr 2022 00:00:00 +0000</pubDate><guid>/journal/2022/04/09/manifesto-of-an-electric-guitar-builder/</guid><description>&lt;p class="g-0 small"&gt;&lt;em&gt;
+ The &lt;a href="/journal/2022/04/02/the-handmade-question/"&gt;previous entry&lt;/a&gt; in this
+ &lt;a href="/philosophy/"&gt;four part series&lt;/a&gt; found me questioning some long held beliefs around the value
+ of handmade instruments and making the decision to use all the modern tools available to me. This final entry
+ outlines some of the other important choices that help shape my instruments.
+&lt;/em&gt;&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ There's a &lt;a href="https://agilemanifesto.org/" target="_blank"&gt;famous document&lt;/a&gt; in the software world that
+ was authored and co-signed by many of the most influential developers in the country. It outlines what they
+ believe are the most important elements when starting a new project. The thing I like about this document
+ is the way in which they evaluate each point using comparison. Every line contains an item on the left and an
+ item on the right. They consider the items on the left to be the more important focus, but make it clear that
+ items on the right are still valuable.
+&lt;/p&gt;</description></item><item><title>The Handmade Question</title><link>/journal/2022/04/02/the-handmade-question/</link><pubDate>Sat, 02 Apr 2022 00:00:00 +0000</pubDate><guid>/journal/2022/04/02/the-handmade-question/</guid><description>&lt;p class="g-0 small"&gt;&lt;em&gt;
+ The &lt;a href="/journal/2022/03/26/reconnecting-with-inspiration/"&gt;previous entry&lt;/a&gt; in this
+ &lt;a href="/philosophy/"&gt;four part series&lt;/a&gt; found me reconnecting with the parts of lutherie that
+ inspired me from the start and deciding to move forward with guitar building in ways I never considered.
+ This entry is an extension of that reconsideration of all things held holy in guitar building.
+&lt;/em&gt;&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ If you went back and looked at my first website from 2004, you'd see I put a lot
+ of emphasis on my instruments being handmade. The entire first run was about as handmade
+ as you could be. I did use a lot of power tools, but very few templates of any kind. As time
+ has gone on I see more and more value around precision, repeatability, and doing complex things
+ in the most quick and efficient manner possible (at my budget). Having a machine that can do a
+ better job than me at tasks I would consider menial, while at the same time being able to quickly
+ iterate on new ideas, is a win on so many levels. At this point I don't see any glamour in making
+ templates for different pickup routes, control layouts, bridge mounting holes or neck pockets by hand.
+&lt;/p&gt;</description></item><item><title>Reconnecting With Inspiration</title><link>/journal/2022/03/26/reconnecting-with-inspiration/</link><pubDate>Sat, 26 Mar 2022 00:00:00 +0000</pubDate><guid>/journal/2022/03/26/reconnecting-with-inspiration/</guid><description>&lt;p class="g-0 small"&gt;&lt;em&gt;
+ The &lt;a href="/journal/2022/03/19/the-golden-age-of-lutherie/"&gt;previous entry&lt;/a&gt; in this
+ &lt;a href="/philosophy/"&gt;four part series&lt;/a&gt; found me questioning my place in the guitar world and eventually
+ leaving to pursue other endeavors. We pick up almost ten years later when my therapist encouraged me to
+ revisit lutherie looking for some long lost seeds of joy.
+&lt;/em&gt;&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ I never really stopped thinking about guitars during the time I was away, but with work and family all I
+ really had time for in the guitar world was thinking. Sadly most of that internal dialogue revolved around
+ my failure to get enough traction to keep things going the first time around, but over time that has lessened
+ and I can see the truth of the situation now. Going back to the prior entry, I spent a lot of time considering
+ where I could potentially fit guitar building into my life and where my interests and goals might fit into the
+ guitar market at large. Through research and careful consideration I slowly eliminated options until it didn't
+ seem like guitar building was something I would return to at all.
+&lt;/p&gt;</description></item><item><title>The Golden Age Of Lutherie</title><link>/journal/2022/03/19/the-golden-age-of-lutherie/</link><pubDate>Sat, 19 Mar 2022 00:00:00 +0000</pubDate><guid>/journal/2022/03/19/the-golden-age-of-lutherie/</guid><description>&lt;p class="g-0"&gt;
+ We're living through what is often called &lt;em&gt;The Golden Age of Lutherie&lt;/em&gt;. Whereas in the past
+ luthiers and large companies tended to guard their secrets, we've seen an explosion
+ of communication and information sharing that's raised the standard for modern instrument building.
+ There are so many quality instruments being offered by so many great builders (both large and small)
+ that the options are really overwhelming. Beyond all the familiar big names and the many popular
+ smaller builders, the quality of instruments coming out of the East has been on the
+ rise for the past 30 years as well. We're at a point now where you can basically name your price and
+ still end up with multiple quality options for almost any kind of stringed instrument. The high-end
+ of the market is still as amazing as ever, but the quality of instruments in the mid and bottom tiers
+ are now much better.
+&lt;/p&gt;</description></item><item><title>Milkman 5W Half Pint Head with Mather Cab in Walnut</title><link>/journal/2022/02/07/milkman-half-pint-walnut-head-mather-cab/</link><pubDate>Mon, 07 Feb 2022 00:00:00 +0000</pubDate><guid>/journal/2022/02/07/milkman-half-pint-walnut-head-mather-cab/</guid><description>&lt;p class="g-0"&gt;
+ If you've dug through the archived journal entries here or seen my
+ &lt;a href="https://www.instagram.com/scott__french/" target="_blank"&gt;Instagram feed&lt;/a&gt; you know that I've
+ owned a lot of Mesa Boogie amps and cabs. I love the way they sound and love that they are made in California,
+ but I always ran into two problems. One, they are universally very heavy amps. That's not a terrible thing if
+ you want something really well made and road worthy, but my gear doesn't move around too much. And two, even with
+ Simul-class down to 15w, the Mark Series amps are still so LOUD. That's a great thing if you are playing out, but
+ for a bedroom player like myself it's tough to even get into the &lt;em&gt;Tone-Zone&amp;trade;&lt;/em&gt; without blowing out
+ the windows. As a result I've sold off pretty much all my Boogie gear. Just in time with Gibson getting involded.
+ That left a hole that needed to be filled with something new.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Dual Rectifier Trem-o-verb 2x12 Hardwood &amp; Wicker Combo</title><link>/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/</link><pubDate>Mon, 09 Aug 2021 00:00:00 +0000</pubDate><guid>/journal/2021/08/09/mesa-boogie-trem-o-verb-2x12-hardwood-combo/</guid><description>&lt;p class="g-0"&gt;
+ This is an early Dual Rectifier in the Trem-o-verb trim. 100-watt combo with two 12" Celestion Vintage
+ 30s. The cab is a beautiful hardwood... I believe it is Imbuia but there are no markings inside. The original
+ grill was wheat, but I had Mesa Boogie build me a new one in wicker cane a few years back. Power tubes
+ are a matched set of vintage Sylvania GC6L6s (STR-415).
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ This is a weird one in that I've never seen another hardwood Trem-o-verb head or combo. The 2x12" combo combined
+ with hardwood cabinet made for a VERY heavy amp. 
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Imbuia &amp; Wicker Thiele Compact Ported Cab</title><link>/journal/2021/01/04/mesa-boogie-thiele-imbuia-cabinet/</link><pubDate>Mon, 04 Jan 2021 00:00:00 +0000</pubDate><guid>/journal/2021/01/04/mesa-boogie-thiele-imbuia-cabinet/</guid><description>&lt;p class="g-0"&gt;
+ This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele with Electro-Voice EVM-12L from 1987. When
+ you consider this thing is over 30 years old it is in pretty nice shape. It was made using amazing 13" wide imbuia
+ boards. Condition is pretty nice overall. There are dents and dings throughout, but overall it presents pretty well.
+ Weight is 48lbs.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ I've purchased this cab twice and both times it was poorly packaged. Both times the grill and baffle was damaged during
+ shipping. Both times I fixed the damage before passing it along.
+&lt;/p&gt;</description></item><item><title>1999 Taylor/Klein Imbuia AB-2 Acoustic Bass Guitar</title><link>/journal/2019/09/22/1999-taylor-klein-ab-2-imbuia-acoustic-bass/</link><pubDate>Sun, 22 Sep 2019 00:00:00 +0000</pubDate><guid>/journal/2019/09/22/1999-taylor-klein-ab-2-imbuia-acoustic-bass/</guid><description>&lt;p class="g-0"&gt;
+ I picked this up recently after about 20 years of wanting one. It's absolutely the nicest acoustic bass guitar I have
+ played... but after owning it for a few weeks I think it is actually a little too nice for me. Oddly enough after so
+ long waiting I lucked into a
+ good deal on an another one of these (AB-1) that needs some work. I am going to let this one go and keep the one that
+ needs some work as I am more of a tweaker.
+&lt;/p&gt;</description></item><item><title>1976 Mesa Boogie Mark I Combo - Factory Upgraded Simul-class DRG</title><link>/journal/2019/04/14/padauk-mesa-boogie-mark-i-1976-drg/</link><pubDate>Sun, 14 Apr 2019 00:00:00 +0000</pubDate><guid>/journal/2019/04/14/padauk-mesa-boogie-mark-i-1976-drg/</guid><description>&lt;p class="g-0"&gt;
+ This is a pretty special Mesa Boogie Mark I. It is an original Mark I, serial A802, and was made in late 1976. Just two
+ amps before Keith Richard's legendary A804! This was originally a 100/60w amp, then factory upgraded to Simul-class in
+ the mid eighties (transformer code is 1985). This upgrade work was confirmed to be factory performed when the amp was
+ sent back to Mesa for a full service and cap job in April 2018. Surprisingly enough I was told this was not the only
+ Mark I to be upgraded to Simul-class, but I have certainly never seen another. I'd love to hear from anyone that has
+ one, or any other weird/rare Mesa gear.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark IIB Coliseum Padauk Hardwood &amp; Wicker Big Brother</title><link>/journal/2019/04/14/padauk-mesa-boogie-iib-coliseum-big-brother/</link><pubDate>Sun, 14 Apr 2019 00:00:00 +0000</pubDate><guid>/journal/2019/04/14/padauk-mesa-boogie-iib-coliseum-big-brother/</guid><description>&lt;p class="g-0"&gt;
+ This is a Mesa Boogie
+ Mark IIB Coliseum, also known as the "Series 300". It's a KG which mean switchable Coliseum 180-watt power section (K)
+ and Graphic EQ (G) options are present. The speaker is an Electro-Voice EVM-15L. The included power tubes are very hard
+ to find STR-415s as would have been included back in the 80s. Serial is K238.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ This amp was originally housed in a
+ black bronco headshell, but was recently moved into this original Mesa Padauk hardwood "Big Brother" combo cab. These
+ 15" hardwood combo cabinets are very hard to find so this is a pretty uncommon combination.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Hardwood &amp; Wicker Dual Rectifier Blue Angel 2x10" Combo</title><link>/journal/2019/04/04/mesa-boogie-hardwood-dual-rectifier-blue-angel/</link><pubDate>Thu, 04 Apr 2019 00:00:00 +0000</pubDate><guid>/journal/2019/04/04/mesa-boogie-hardwood-dual-rectifier-blue-angel/</guid><description>&lt;p class="g-0"&gt;
+ This Blue Angel combo is a really cool and very un-Mesa like amp. I don't think they ever made
+ and another 2x10" as far as I remember and to find one in hardwood was an amazing surprise. There are
+ no markings inside, but if I had to guess I would say it is Imbuia. The power section of this amp 
+ mixing tube types with switchable combinations is also very strange and worth looking into if you're 
+ interested in something different for Mesa Boogie. This is 100% an amp I wish I would have held onto!
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark III / IIIC+ with 105PT &amp; STR-415/416 Imbuia</title><link>/journal/2019/03/29/mesa-boogie-mark-iiic-plus-drg-imbuia-combo/</link><pubDate>Fri, 29 Mar 2019 00:00:00 +0000</pubDate><guid>/journal/2019/03/29/mesa-boogie-mark-iiic-plus-drg-imbuia-combo/</guid><description>&lt;p class="g-0"&gt;
+ If you're looking for the best possible Mark III then you can stop here, you've found it.
+ This is a 1985 Mesa Boogie Mark III. It's an early no-stripe version released just after the
+ Mark IIC+, and being a transition model they share a few common elements. The 105 power
+ transformer and heavier faceplate are carried over from the IIC+. This is a DRG, meaning
+ Simul-class, Reverb, and Graphic EQ options. It also has an Electro Voice EVM-12L which was
+ the premium speaker upgrade in 1985.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Thiele Ported Compact Cab in Imbuia Hardwood &amp; Wicker</title><link>/journal/2019/01/09/mesa-boogie-thiele-cabinet-imbuia/</link><pubDate>Wed, 09 Jan 2019 00:00:00 +0000</pubDate><guid>/journal/2019/01/09/mesa-boogie-thiele-cabinet-imbuia/</guid><description>&lt;p class="g-0"&gt;
+ This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele with EVM-12L from the Mark III era. When
+ you consider this thing is around 30 years old it is in pretty nice shape. It was made using amazing 13" wide
+ imbuia boards. Condition is pretty nice overall. There are dents and dings throughout, and also some substantial
+ scratches on top from amp feet. The speaker and it has a 1989 date code.
+&lt;/p&gt;</description></item><item><title>1994 Mesa Boogie Imbuia &amp; Wicker Half-Back Speaker Cab</title><link>/journal/2019/01/08/mesa-boogie-imbuia-half-back-cabinet/</link><pubDate>Tue, 08 Jan 2019 00:00:00 +0000</pubDate><guid>/journal/2019/01/08/mesa-boogie-imbuia-half-back-cabinet/</guid><description>&lt;p class="g-0"&gt;
+ This is a beautiful hardwood &amp; wicker speaker cabinet from Mesa Engineering. It's a half-back with an EVM-12L from 1994.
+ Between the year and the logo plate this looks like something that would have been bundled with a Mark IV. I can see
+ from inside that at some point a speaker was rear mounted in this cab. Based on the foam left behind I would guess it
+ was a C90. Around this time an EVM-12L would have the black sticker so this may be an older non-original speaker. It's
+ still correct for a Boogie though and in many people's eyes better than a C90. The EVM-12L is front mounted as you'd
+ expect.
+&lt;/p&gt;</description></item><item><title>Coilton the Accuwinder CW-11B Coil Winding Machine</title><link>/journal/2018/11/18/accuwinder-pickup-winder/</link><pubDate>Sun, 18 Nov 2018 00:00:00 +0000</pubDate><guid>/journal/2018/11/18/accuwinder-pickup-winder/</guid><description>&lt;p class="g-0"&gt;
+ This was a serendipitous find. Years ago my therapist suggested I spend more idle time in the evening without
+ a digital device in front of me. It took a while before I gave it a fair shot, but upon trying it out
+ my mind started filling up with new ideas almost immediately. Very quickly it became obvious I needed a pickup
+ winder to start working through some of these ideas. I had looked at buying winders before but they always felt
+ fairly expensive for the limited functionality. From there the obvious route seemed like building one, but I don't
+ have a lot of free time these days. I checked eBay on a whim and found this crazy old coil winding
+ machine recently listed. I feel very lucky because I've never seen another listed for sale. It wasn't cheap, but
+ I still consider it an amazing deal when compared to the pickup winders you see available at luthiery supply shops.
+&lt;/p&gt;</description></item><item><title>1990 Boire Warwick Dolphin Pro I Bass</title><link>/journal/2018/05/09/boire-warwick-dolphin-pro-1-bass/</link><pubDate>Wed, 09 May 2018 00:00:00 +0000</pubDate><guid>/journal/2018/05/09/boire-warwick-dolphin-pro-1-bass/</guid><description>&lt;p class="g-0"&gt;
+ This is a no-compromise early Warwick Dolphin Pro I with all the best features. Being a 1990 it's still in the Warwick
+ "handmade" era. It has the coveted Boire Rosewood body instead of the later Ovangkol. Bartolini J+MM Pickups and
+ 2-Band Pre-amp instead of later MEC. Satin Chrome (also called titanium or platinum) hardware including Schaller strap
+ locks. 7-piece Wenge/Zebrano neck WITHOUT the volute like the later Dolphins. No modifications, missing pieces, or weird
+ custom features. If you had to come up with a definition for the perfect early Dolphin, this would be it.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Padauk &amp; Wicker Half-Back Speaker Cabinet</title><link>/journal/2017/12/24/mesa-boogie-padauk-half-back-cabinet/</link><pubDate>Sun, 24 Dec 2017 00:00:00 +0000</pubDate><guid>/journal/2017/12/24/mesa-boogie-padauk-half-back-cabinet/</guid><description>&lt;p class="g-0"&gt;
+ This is a beautiful Mesa speaker cabinet, a vintage hardwood &amp; wicker half-back with original EVM-12L from the early 80s.
+ When you consider this thing is around 35 years old it is in almost perfect shape. It was made using amazing 11" wide
+ boards. Based on the grain and era I think this may be padauk. There are no factory markings inside the cab but based on
+ the logo plate and jack mount it looks to be from the Mark II/IIB/IIC/IIC+ era.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Imbuia Hardwood &amp; Wicker Thiele Ported Compact Cab</title><link>/journal/2017/11/25/mesa-boogie-imbuia-thiele-ported-cab/</link><pubDate>Sat, 25 Nov 2017 00:00:00 +0000</pubDate><guid>/journal/2017/11/25/mesa-boogie-imbuia-thiele-ported-cab/</guid><description>&lt;p class="g-0"&gt;
+ This is the Holy Grail of Mesa cabs, a vintage hardwood &amp; wicker Thiele compact cab with the original EVM-12L. This one
+ is in Imbuia and the figure is gorgeous. Judging from the logo plate and jack style I would guess this is from the mid
+ to late eighties.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ The condition is solid, but a little rough around the edges. Someone definitely loved this cab and got a lot of use out
+ of it. There are a good amount of dents and dings as shown in the photos. That all being said, you usually only see one
+ or two of these go up for sale online every year, so finding one at all is a rare event.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark IIC+ Simul-Class, GEQ, Hardwood Medium Head</title><link>/journal/2017/09/06/mesa-boogie-mark-iic-plus-head/</link><pubDate>Wed, 06 Sep 2017 00:00:00 +0000</pubDate><guid>/journal/2017/09/06/mesa-boogie-mark-iic-plus-head/</guid><description>&lt;p class="g-0"&gt;
+ This is a holy grail kind of amp on multiple fronts. IIC+/Simul-Class/GEQ is the most desired vintage Boogie by far, and
+ for the hardwood fans these medium head shells in hardwood/wicker are almost never to be found, and the 415/416 power
+ tube combo is the best for vintage Simul-Class Boogies. STR-415s are not common, but STR-416s have become VERY rare. On
+ top of that, we have all the original paperwork. The tubes are tested and matching.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Lone Star Special Tasmanian Blackwood Hardwood Combo</title><link>/journal/2017/09/04/tasmanian-blackwood-mesa-boogie-lone-star-special/</link><pubDate>Mon, 04 Sep 2017 00:00:00 +0000</pubDate><guid>/journal/2017/09/04/tasmanian-blackwood-mesa-boogie-lone-star-special/</guid><description>This Mesa Boogie Lone Star Special features a fairly uncommon Tasmanian Blackwood hardwood combo cabinet.
+Lots of tonal options and the great MC-90 speaker. Another one that got away but you can't keep them all.</description></item><item><title>Mesa Boogie Mark III Black Stripe DRG Imbuia Combo</title><link>/journal/2017/09/03/mesa-boogie-mark-iii-black-stripe-drg-imbuia-combo/</link><pubDate>Sun, 03 Sep 2017 00:00:00 +0000</pubDate><guid>/journal/2017/09/03/mesa-boogie-mark-iii-black-stripe-drg-imbuia-combo/</guid><description>&lt;p class="g-0"&gt;
+ This is a 1985 MESA/Boogie Mark III Combo. It is a DRG model, which means Simul-Class power section,
+ Reverb, and Graphic EQ. This is a black/no-stripe revision which is the first of the Mark IIIs. Some
+ early black/no-stripe examples share several features with the Mark IIC+. First, this amp has the
+ early-style etched face plate where all the lines and text are metal instead of white paint. These
+ hold up a lot better than the painted face plates. This also has the 105 power transformer commonly
+ found on the Simul-Class IIC+. I'm including four matching USA Made Mesa STR-415 power tubes which
+ are the best option for amps with the 105PT. These are the tubes these amps were originally designed
+ alongside. The cabinet is made from Imbuia and it has a wicker grill. The speaker is an Electro-Voice
+ EVM-12L which is the most popular option for these amps.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark III/IIC+ Red Stripe Head, Simul-Class, GEQ</title><link>/journal/2017/05/20/mesa-boogie-mark-iii-c-plus-head-drg/</link><pubDate>Sat, 20 May 2017 00:00:00 +0000</pubDate><guid>/journal/2017/05/20/mesa-boogie-mark-iii-c-plus-head-drg/</guid><description>&lt;p class="g-0"&gt;
+ This is a 1987 Mesa
+ Boogie Mark III Head. It's the Red Stripe version. It's fully loaded with Graphic EQ, Reverb, and Simul-class. It's also
+ fully loaded in that it has the IIC+/III+ Upgrade, Reverb Fix, R2 Volume Mod, and a Triode/Pentode switch which you
+ don't often see on these. That is just about every feature you can expect to find on a Mark III. On top of that, it
+ comes in a beautiful Hardwood and Wicker headshell. On top of THAT, it has a full set of Winged "C" power tubes. There
+ is not much else to look for. Even though I do
+ not have the original documentation, I was able to confirm with Mesa directly that they did all the modifications to
+ this amp.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark III Blue Stripe DRG Imbuia Combo</title><link>/journal/2017/03/14/mesa-boogie-mark-iii-blue-stripe-drg-imbuia-combo/</link><pubDate>Tue, 14 Mar 2017 00:00:00 +0000</pubDate><guid>/journal/2017/03/14/mesa-boogie-mark-iii-blue-stripe-drg-imbuia-combo/</guid><description>&lt;p class="g-0"&gt;
+ You're looking at a 1988 Mesa Boogie Mark III Blue Stripe Combo. It is a DRG, meaning
+ Simul-class power, Reverb, and Graphic EQ. It also has an Electro-Voice EVM-12L 12" speaker.
+ The cabinet is unmarked, but it looks like other cabinets I've had that were marked Imbuia.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ This is basically a fully loaded Mark III with all the preferred features. On top of all
+ that, it already has the factory R2 volume mod and reverb fix.
+ The amp/chassis is very clean. The cab does show some wear, but considering its age it is
+ still in beautiful shape. Very dark wood, but gorgeous figure hidden in there.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Hardwood &amp; Wicker Mark IIC Combo</title><link>/journal/2017/01/17/mesa-boogie-hardwood-wicker-mark-iic-combo/</link><pubDate>Tue, 17 Jan 2017 00:00:00 +0000</pubDate><guid>/journal/2017/01/17/mesa-boogie-hardwood-wicker-mark-iic-combo/</guid><description>&lt;p class="g-0"&gt;
+ This is a very clean Mark IIC in its original hardwood &amp; wicker cabinet. It's a 60 watt model
+ with reverb. The speaker is a Mesa/Celestion Black Shadow MC-90. I am not sure the wood species,
+ but it does seem to fit in with other hardwood Mark series amps of this era. My guess would be
+ padauk.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ When I purchased this amp I was told it had a recent service/cleaning including new caps and power
+ cord. An "OEM" Howard Industries cooling fan has also been added. I have not confirmed any of the
+ service but the amp does seem to be in good shape.
+&lt;/p&gt;</description></item><item><title>Mesa Boogie Mark III Purple Stripe DRG Imbuia Combo</title><link>/journal/2016/10/20/mesa-boogie-mark-iii-purple-stripe-drg-imbuia-combo/</link><pubDate>Thu, 20 Oct 2016 00:00:00 +0000</pubDate><guid>/journal/2016/10/20/mesa-boogie-mark-iii-purple-stripe-drg-imbuia-combo/</guid><description>&lt;p class="g-0"&gt;
+ This is a 1986 Mesa Boogie Mark III Purple Stripe Combo in Imbuya and Wicker. As far as I know
+ this amp is 100% original.
+ Features include Graphic EQ, Reverb, and Simul-Class which would make this a DRG. Also includes
+ the iconic Electro Voice EVM-12L speaker. Chassis mount is SUS-4. Original vinyl cover is quite
+ worn out. Does the job but doesn't look very good.
+&lt;/p&gt;
+&lt;p class="g-0"&gt;
+ You can judge the condition for yourself based on the photos. The imbuya cab I would rate as "good".
+ The face and top are pretty clean but the back has some big bumps. The amp itself is super clean with
+ an unblemished face, clean transformer and heat sink, all slider knobs in place, etc. As far as I
+ understand it has not been modded, restored, or serviced any time recently.
+&lt;/p&gt;</description></item><item><title>1981 Imbuia Hardwood &amp; Wicker Mesa Boogie Mark IIB Combo Amp</title><link>/journal/2016/08/26/padauk-mesa-boogie-mark-iib/</link><pubDate>Fri, 26 Aug 2016 00:00:00 +0000</pubDate><guid>/journal/2016/08/26/padauk-mesa-boogie-mark-iib/</guid><description>This is a beautiful 1981 Mesa Boogie Mark IIB combo. As far as I know/understand this amp is in completetly original.
+It is in very nice condition, especially when you consider it is 35
+years old. I contacted Mesa Boogie support and they think this cabinet is made from imbuya. That seems to be par for the
+course for this era, but this certainly has more contrast in the grain than a lot of others I have seen listed as
+imbuya. This is a 100/60 model with reverb and graphic EQ. Comes with original/period correct JBL E120. Very nice all
+around, everything works. I played with it for about 45 minutes the other night, and the only bad thing I can say is the
+cooling fan is a little noisy. If you're playing at any kind of volume that isn't an issue. I've seen the same thing
+with other Mark series amps in the past. I think it is just how it goes with these.</description></item><item><title>Mesa Boogie Padauk Hardwood &amp; Wicker Thiele Ported Cab Set</title><link>/journal/2016/08/26/padauk-mesa-boogie-thiele/</link><pubDate>Fri, 26 Aug 2016 00:00:00 +0000</pubDate><guid>/journal/2016/08/26/padauk-mesa-boogie-thiele/</guid><description>This is the Holy Grail of Mesa cabs, a vintage hardwood &amp;amp; wicker Thiele with original EVM-12L from 1986. When you
+consider this thing is around 30 years old it is in great shape. It was made using amazing 13" wide padauk boards. The
+condition is pretty good, but all the patina is also perfect to match a Mark head or combo from the era. I have
+been looking for one of these for quite a while and was lucky enough to find an original matching pair. I wish I 
+would have kept them!</description></item><item><title>1993 Imbuia Hardwood &amp; Wicker Mesa Boogie Mark IV Compact Combo</title><link>/journal/2014/12/07/imbuia-mesa-boogie-mark-iv/</link><pubDate>Sun, 07 Dec 2014 00:00:00 +0000</pubDate><guid>/journal/2014/12/07/imbuia-mesa-boogie-mark-iv/</guid><description>Here is a beautiful Mark IV from 1993. This is the "A" version which can be distinguished by the attached power cord and lack of foot switchable reverb.
+The upside to the "A" version amps is the lead
+channel voicing is closer to the original IIC+. This is a imbuia wood cabinet with wicker grill and it is the "compact"
+cab size. The great looks and small size makes for a perfect living room combo. Don't take that to mean it isn't a great
+sounding amp as well, it's amazing. It also has the volume to gig with no problem. This Mark IV originally came with an
+Electro-Voice EVM12L which I found to be pretty sterile in the open back combo. I replaced it with a "vintage" Black
+Shadow Celestion MC-90. The Celestion meets the wattage requirements but has much more guitar character than the
+EVM-12L, which is more of a sound reinforcement speaker. I recently went through the amp, cleaned it, replaced the
+reverb
+tank with an OEM Mesa model, and replaced the
+speaker. It is ready to rock. This amp really has it all in a tiny package... tone for days, tons of flexibility and lots
+of power.</description></item><item><title>SF3co: Eco Friendly Guitar</title><link>/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/</link><pubDate>Sun, 07 Nov 2010 00:00:00 +0000</pubDate><guid>/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/</guid><description>&lt;figure class="text-end"&gt;
+ &lt;blockquote class="blockquote"&gt;
+ &lt;p class="pink light-quote"&gt;&lt;em&gt;The most important thing to do in your life is to not interfere with
+ somebody else's life.&lt;/em&gt;&lt;/p&gt;
+ &lt;/blockquote&gt;
+ &lt;figcaption class="blockquote-footer"&gt;
+ Frank Zappa
+ &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p class="g-0"&gt;
+ I doubt Zappa had any kind of ecological issues in mind when he said this but I'll happily quote one of my heroes when
+ his words sum up my feelings so perfectly.
+&lt;/p&gt;
+&lt;h5 class="mt-3 g-0 pink"&gt;Background: The Problem&lt;/h5&gt;
+&lt;hr class="my-1 w-100" /&gt;
+&lt;p class="g-0"&gt;
+ When I first became interested in guitars and music I had no idea where the materials for new instruments came from or
+ who made them. I was 12 at the time and my father had been playing guitar all of my life. I started playing and
+ continued for many years without thinking much about how these instruments came to be. Even when my interest piqued and
+ I decided to start building there still wasn't much thought about the social or ecological impact of a new guitar.
+&lt;/p&gt;</description></item></channel></rss>

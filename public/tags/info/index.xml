@@ -1,26 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Info on Scott French</title>
-    <link>/tags/info/</link>
-    <description>Recent content in Info on Scott French</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 04 Feb 2022 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/info/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>About Me</title>
-      <link>/about/</link>
-      <pubDate>Fri, 04 Feb 2022 00:00:00 +0000</pubDate>
-      <guid>/about/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;   Hello! I&#39;m Scott French, a guitar builder and software developer from Northern California.&#xA;   This page is just about me, if you&#39;re interested in learning about my approach to instrument&#xA;   building please check out the &lt;a href=&#34;/philosophy&#34;&gt;Philosophy&lt;/a&gt; page instead.&#xA;&lt;/p&gt;&#xA;&lt;h5 class=&#34;mt-2 mb-1 g-0 pink&#34;&gt;The early years&lt;/h5&gt;&#xA;&lt;hr class=&#34;my-1 w-100&#34; /&gt;&#xA;&lt;p class=&#34;g-0&#34;&gt;&#xA;   I was born in &lt;em&gt;The Capital of Silicon Valley&lt;/em&gt;, San Jose in the early 80s.&#xA;   My family later relocated to the Sierra Foothills where I still reside with my own family.&#xA;   Growing up in California in the 80s and 90s I was into movies, music, and video games like&#xA;   most kids. My dad played guitar and by sixth grade I had picked it up myself.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Home</title>
-      <link>/</link>
-      <pubDate>Fri, 04 Feb 2022 00:00:00 +0000</pubDate>
-      <guid>/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;What a fella!&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Info on Scott French</title><link>/tags/info/</link><description>Recent content in Info on Scott French</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 04 Feb 2022 00:00:00 +0000</lastBuildDate><atom:link href="/tags/info/index.xml" rel="self" type="application/rss+xml"/><item><title>About Me</title><link>/about/</link><pubDate>Fri, 04 Feb 2022 00:00:00 +0000</pubDate><guid>/about/</guid><description>&lt;p class="g-0"&gt;
+ Hello! I'm Scott French, a guitar builder and software developer from Northern California.
+ This page is just about me, if you're interested in learning about my approach to instrument
+ building please check out the &lt;a href="/philosophy"&gt;Philosophy&lt;/a&gt; page instead.
+&lt;/p&gt;
+&lt;h5 class="mt-2 mb-1 g-0 pink"&gt;The early years&lt;/h5&gt;
+&lt;hr class="my-1 w-100" /&gt;
+&lt;p class="g-0"&gt;
+ I was born in &lt;em&gt;The Capital of Silicon Valley&lt;/em&gt;, San Jose in the early 80s.
+ My family later relocated to the Sierra Foothills where I still reside with my own family.
+ Growing up in California in the 80s and 90s I was into movies, music, and video games like
+ most kids. My dad played guitar and by sixth grade I had picked it up myself.
+&lt;/p&gt;</description></item><item><title>Home</title><link>/</link><pubDate>Fri, 04 Feb 2022 00:00:00 +0000</pubDate><guid>/</guid><description>&lt;p class="g-0"&gt;What a fella!&lt;/p&gt;</description></item></channel></rss>

@@ -16,7 +16,7 @@ phases:
       - ls -la
   build:
     commands:
-      - hugo verbose
+      - hugo --logLevel info --gc --minify
 artifacts:
   files:
     - '**/*'

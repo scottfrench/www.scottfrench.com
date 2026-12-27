@@ -1,68 +1,42 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>One-Piece on Scott French</title>
-    <link>/tags/one-piece/</link>
-    <description>Recent content in One-Piece on Scott French</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 30 Jun 2023 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/one-piece/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>May and June 2023 Update</title>
-      <link>/journal/2023/06/30/may-june-2023-update/</link>
-      <pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/06/30/may-june-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    This journal was intended to be updated monthly, but here we are with back-to-back entries spanning &#xA;    two full months each. I should be back on the monthly schedule going forward. One more note before&#xA;    moving into the actual update... I had planned on attending the 2023 GAL Convention this upcoming week,&#xA;    but when I starting really looking at my current progress and funds, I decided it would be better to &#xA;    spend that time and money working on an actual guitar instead of going on a trip. It&#39;s a big bummer to&#xA;    miss it, but I am trying to stay as focused as I can on this project until I am done. I do hope to get&#xA;    out a bit more in the future though. I think my next oportunity will be Kauerfest at&#xA;    &lt;a href=&#34;https://www.kauerguitars.com&#34; target=&#34;_blank&#34;&gt;Kauer Guitars&lt;/a&gt; down in Elk Grove this September.&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>March and April 2023 Update</title>
-      <link>/journal/2023/04/17/march-april-2023-update/</link>
-      <pubDate>Mon, 17 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>/journal/2023/04/17/march-april-2023-update/</guid>
-      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    March started slow with sickness and bad weather, then ended with even more snow. Throughout the&#xA;    month I continued making progress on digitizing the SF3 design into 3D for future&#xA;    CAD/CAM options. For now I will be doing a lot of the work on this next SF3 by hand because&#xA;    I don&#39;t want to waste any of this good weather on the computer. Speaking of the new SF3, there&#xA;    is some new progress here and at the project page below. Just look at that one-piece claro walnut&#xA;    top!&#xA;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chambered Claro Walnut SF3 Carve Top Guitar</title>
-      <link>/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/</link>
-      <pubDate>Wed, 24 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/</guid>
-      <description>The first step toward a new generation of SF3 Guitars.&lt;!-- &#34;entries&#34;: [&#xA;{&#xA;    &#34;img&#34;: &#34;&#34;,&#xA;    &#34;href&#34;: &#34;/progress/chambered-claro-walnut-sf3-carve-top-guitar/&#34;&#xA;}&#xA;], --&gt;</description>
-    </item>
-    <item>
-      <title>SF3co Eco Guitar Prototype</title>
-      <link>/instruments/claro-walnut-sf3co-eco-guitar-prototype/</link>
-      <pubDate>Sat, 27 Aug 2011 00:00:00 +0000</pubDate>
-      <guid>/instruments/claro-walnut-sf3co-eco-guitar-prototype/</guid>
-      <description>I started this prototype and the potential line of instruments it represented after taking a break from lutherie.&#xA;It marked a shift in how I think about guitars and how I go about working on a project. Even though it was ultimately&#xA;not a success, I did learn a lot about doing things &lt;span class=&#34;fw-bold&#34;&gt;I&lt;/span&gt; actually care about. The response to&#xA;this instrument from potential customers was very strong and the fact that I didn&#39;t build a ton of them for excited&#xA;customers really has more to do with my own personal situation starting a family and nothing to do with players&#39;&#xA;appetite for &#39;alternative&#39; instruments. I did a long write up on the&#xA;&lt;a href=&#34;/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/&#34;&gt;SF3co Project&lt;/a&gt; in my journal.</description>
-    </item>
-    <item>
-      <title>Claro Walnut SF3 Singlecut Bass Guitar</title>
-      <link>/instruments/claro-walnut-sf3-singlecut-bass-guitar/</link>
-      <pubDate>Sat, 19 Jul 2008 00:00:00 +0000</pubDate>
-      <guid>/instruments/claro-walnut-sf3-singlecut-bass-guitar/</guid>
-      <description>This was the rare instrument I actuatlly built on spec and the whole thing just went quick and easy.&#xA;I lucked into this beautiful and THICK Claro Walnut body blank that just perfectly fit with this &#xA;singlecut SF3 bodystyle. I already had all the hardware and electronics around so this project came together&#xA;in a matter of days. It ended up going to local person with some interesting stories and a great instrument&#xA;collection.</description>
-    </item>
-    <item>
-      <title>Wenge &amp; Mahogany SF3 Chambered Guitar</title>
-      <link>/instruments/wenge-mahogany-sf3-chambered-guitar/</link>
-      <pubDate>Wed, 09 May 2007 00:00:00 +0000</pubDate>
-      <guid>/instruments/wenge-mahogany-sf3-chambered-guitar/</guid>
-      <description>There was a time when it was very hard to find to find wenge locally so I generally grabbed&#xA;it whenever it did show up. With that spirit one day I visited my most local, small town lumber&#xA;store and found some HUGE wenge slabs with plenty of space for multiple one-piece tops. I bought&#xA;all the clean boards and have been using them ever since. For me this guitar really was all&#xA;about finding the perfect layout for this SF3 on one of those huge wenge slabs.</description>
-    </item>
-    <item>
-      <title>Swamp Ash SF3 Lightweight Guitar</title>
-      <link>/instruments/swamp-ash-sf3-lightweight-guitar/</link>
-      <pubDate>Sun, 04 Dec 2005 00:00:00 +0000</pubDate>
-      <guid>/instruments/swamp-ash-sf3-lightweight-guitar/</guid>
-      <description>This is a project that evolved a lot from start to finish, but one goal all along was to make a very light&#xA;guitar. This one-piece swamp ash body was light to start, but I had the face sliced off so we could&#xA;do some chambering and make it even lighter.</description>
-    </item>
-    <item>
-      <title>Claro Walnut SF3 Lightweight Guitar</title>
-      <link>/instruments/claro-walnut-sf3-lightweight-guitar/</link>
-      <pubDate>Tue, 14 Jun 2005 00:00:00 +0000</pubDate>
-      <guid>/instruments/claro-walnut-sf3-lightweight-guitar/</guid>
-      <description>It&#39;s an amazing thing when you get your first real customer. Working at the First Act Studio for Artists I had already worked on a good amount&#xA;of instruments for big names, and I was lucky enough to have some awesome musicians as friends that I had built for, but this was my first&#xA;real customer. We exchanged a few emails about the specs then one day a check showed up and I started building. This was a great first&#xA;interaction with some really nice details to execute. I feel very blessed to have had people trust me with their instrument dreams&#xA;almost immediately upon hanging my shingle. This was also one of the instruments that started my love afair with Claro Walnut.</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>One-Piece on Scott French</title><link>/tags/one-piece/</link><description>Recent content in One-Piece on Scott French</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 30 Jun 2023 00:00:00 +0000</lastBuildDate><atom:link href="/tags/one-piece/index.xml" rel="self" type="application/rss+xml"/><item><title>May and June 2023 Update</title><link>/journal/2023/06/30/may-june-2023-update/</link><pubDate>Fri, 30 Jun 2023 00:00:00 +0000</pubDate><guid>/journal/2023/06/30/may-june-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ This journal was intended to be updated monthly, but here we are with back-to-back entries spanning 
+ two full months each. I should be back on the monthly schedule going forward. One more note before
+ moving into the actual update... I had planned on attending the 2023 GAL Convention this upcoming week,
+ but when I starting really looking at my current progress and funds, I decided it would be better to 
+ spend that time and money working on an actual guitar instead of going on a trip. It's a big bummer to
+ miss it, but I am trying to stay as focused as I can on this project until I am done. I do hope to get
+ out a bit more in the future though. I think my next oportunity will be Kauerfest at
+ &lt;a href="https://www.kauerguitars.com" target="_blank"&gt;Kauer Guitars&lt;/a&gt; down in Elk Grove this September.
+&lt;/p&gt;</description></item><item><title>March and April 2023 Update</title><link>/journal/2023/04/17/march-april-2023-update/</link><pubDate>Mon, 17 Apr 2023 00:00:00 +0000</pubDate><guid>/journal/2023/04/17/march-april-2023-update/</guid><description>&lt;p class="g-0"&gt;
+ March started slow with sickness and bad weather, then ended with even more snow. Throughout the
+ month I continued making progress on digitizing the SF3 design into 3D for future
+ CAD/CAM options. For now I will be doing a lot of the work on this next SF3 by hand because
+ I don't want to waste any of this good weather on the computer. Speaking of the new SF3, there
+ is some new progress here and at the project page below. Just look at that one-piece claro walnut
+ top!
+&lt;/p&gt;</description></item><item><title>Chambered Claro Walnut SF3 Carve Top Guitar</title><link>/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/</link><pubDate>Wed, 24 Aug 2022 00:00:00 +0000</pubDate><guid>/in-progress/chambered-claro-walnut-sf3-carve-top-guitar/</guid><description>The first step toward a new generation of SF3 Guitars.&lt;!-- "entries": [
+{
+ "img": "",
+ "href": "/progress/chambered-claro-walnut-sf3-carve-top-guitar/"
+}
+], --&gt;</description></item><item><title>SF3co Eco Guitar Prototype</title><link>/instruments/claro-walnut-sf3co-eco-guitar-prototype/</link><pubDate>Sat, 27 Aug 2011 00:00:00 +0000</pubDate><guid>/instruments/claro-walnut-sf3co-eco-guitar-prototype/</guid><description>I started this prototype and the potential line of instruments it represented after taking a break from lutherie.
+It marked a shift in how I think about guitars and how I go about working on a project. Even though it was ultimately
+not a success, I did learn a lot about doing things &lt;span class="fw-bold"&gt;I&lt;/span&gt; actually care about. The response to
+this instrument from potential customers was very strong and the fact that I didn't build a ton of them for excited
+customers really has more to do with my own personal situation starting a family and nothing to do with players'
+appetite for 'alternative' instruments. I did a long write up on the
+&lt;a href="/journal/2010/11/07/sf3co-eco-friendly-electric-guitar/"&gt;SF3co Project&lt;/a&gt; in my journal.</description></item><item><title>Claro Walnut SF3 Singlecut Bass Guitar</title><link>/instruments/claro-walnut-sf3-singlecut-bass-guitar/</link><pubDate>Sat, 19 Jul 2008 00:00:00 +0000</pubDate><guid>/instruments/claro-walnut-sf3-singlecut-bass-guitar/</guid><description>This was the rare instrument I actuatlly built on spec and the whole thing just went quick and easy.
+I lucked into this beautiful and THICK Claro Walnut body blank that just perfectly fit with this 
+singlecut SF3 bodystyle. I already had all the hardware and electronics around so this project came together
+in a matter of days. It ended up going to local person with some interesting stories and a great instrument
+collection.</description></item><item><title>Wenge &amp; Mahogany SF3 Chambered Guitar</title><link>/instruments/wenge-mahogany-sf3-chambered-guitar/</link><pubDate>Wed, 09 May 2007 00:00:00 +0000</pubDate><guid>/instruments/wenge-mahogany-sf3-chambered-guitar/</guid><description>There was a time when it was very hard to find to find wenge locally so I generally grabbed
+it whenever it did show up. With that spirit one day I visited my most local, small town lumber
+store and found some HUGE wenge slabs with plenty of space for multiple one-piece tops. I bought
+all the clean boards and have been using them ever since. For me this guitar really was all
+about finding the perfect layout for this SF3 on one of those huge wenge slabs.</description></item><item><title>Swamp Ash SF3 Lightweight Guitar</title><link>/instruments/swamp-ash-sf3-lightweight-guitar/</link><pubDate>Sun, 04 Dec 2005 00:00:00 +0000</pubDate><guid>/instruments/swamp-ash-sf3-lightweight-guitar/</guid><description>This is a project that evolved a lot from start to finish, but one goal all along was to make a very light
+guitar. This one-piece swamp ash body was light to start, but I had the face sliced off so we could
+do some chambering and make it even lighter.</description></item><item><title>Claro Walnut SF3 Lightweight Guitar</title><link>/instruments/claro-walnut-sf3-lightweight-guitar/</link><pubDate>Tue, 14 Jun 2005 00:00:00 +0000</pubDate><guid>/instruments/claro-walnut-sf3-lightweight-guitar/</guid><description>It's an amazing thing when you get your first real customer. Working at the First Act Studio for Artists I had already worked on a good amount
+of instruments for big names, and I was lucky enough to have some awesome musicians as friends that I had built for, but this was my first
+real customer. We exchanged a few emails about the specs then one day a check showed up and I started building. This was a great first
+interaction with some really nice details to execute. I feel very blessed to have had people trust me with their instrument dreams
+almost immediately upon hanging my shingle. This was also one of the instruments that started my love afair with Claro Walnut.</description></item></channel></rss>
