@@ -22,7 +22,26 @@
             <div class="row p-3 pt-0 border shadow">
                 <h3 class="mt-4 g-0 pink light">{{ .Title }}</h3>
               <hr class="mt-2 mb-2">
-              <p class="small text-end mb-4"><em>Posted on {{ .Date.Format "January 2, 2006" }} by <a href="/about">Scott French</a></em></p>
+              <p class="small text-end {{ if .Params.price }}mb-2{{ else }}mb-4{{ end }}"><em>Posted on {{ .Date.Format "January 2, 2006" }} by <a href="/about">Scott French</a></em></p>
+              {{- with .Params.price -}}
+              {{- $currency := $.Params.priceCurrency | default "USD" -}}
+              {{- $availability := $.Params.availability -}}
+              <p class="small text-end {{ if or $.Params.strings $.Params.color $.Params.serial }}mb-1{{ else }}mb-4{{ end }}">
+                {{- if or (eq $availability "SoldOut") (and (not $availability) (in $.Params.tags "sold")) -}}
+                <span class="badge bg-dark">Sold</span>
+                {{- end }}
+                {{ if eq $currency "USD" }}${{ end }}{{ lang.FormatNumber 0 (int .) }}{{ if ne $currency "USD" }} {{ $currency }}{{ end }}
+              </p>
+              {{- end -}}
+              {{- if or .Params.strings .Params.color .Params.serial -}}
+              <p class="small text-end mb-4">
+                {{- with .Params.strings }}{{ . }}-string{{ end -}}
+                {{- if and .Params.strings .Params.color }} · {{ end -}}
+                {{- with .Params.color }}{{ . }}{{ end -}}
+                {{- if and (or .Params.strings .Params.color) .Params.serial }} · {{ end -}}
+                {{- with .Params.serial }}Serial {{ . }}{{ end -}}
+              </p>
+              {{- end -}}
               {{.Content}}
 
               <hr class="mt-4 mb-3">

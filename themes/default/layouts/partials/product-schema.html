@@ -1,0 +1,66 @@
+{{- if .Params.price -}}
+{{- $currency := .Params.priceCurrency | default "USD" -}}
+{{- $condition := .Params.itemCondition | default "UsedCondition" -}}
+{{- $availability := .Params.availability -}}
+{{- if not $availability -}}
+  {{- if in .Params.tags "sold" -}}
+    {{- $availability = "SoldOut" -}}
+  {{- else -}}
+    {{- $availability = "InStock" -}}
+  {{- end -}}
+{{- end -}}
+{{- $srcs := .Params.images -}}
+{{- if not $srcs -}}
+  {{- with .Params.previewImage -}}
+    {{- $srcs = slice . -}}
+  {{- end -}}
+{{- end -}}
+{{- $images := slice -}}
+{{- range $srcs -}}
+  {{- $images = $images | append (printf "%s%s" $.Site.Params.imgURL .) -}}
+{{- end -}}
+{{- $description := .Params.productDescription -}}
+{{- if not $description -}}
+  {{- $description = .Plain | replaceRE `\s+` " " | strings.TrimSpace | truncate 500 | htmlUnescape -}}
+{{- end -}}
+{{- $offer := dict
+  "@type" "Offer"
+  "url" .Permalink
+  "priceCurrency" $currency
+  "price" .Params.price
+  "availability" (printf "https://schema.org/%s" $availability)
+  "itemCondition" (printf "https://schema.org/%s" $condition)
+  "seller" (dict "@type" "Person" "name" .Site.Title)
+-}}
+{{- $type := "Product" -}}
+{{- if .Params.serial -}}
+  {{- $type = slice "Product" "IndividualProduct" -}}
+{{- end -}}
+{{- $props := slice -}}
+{{- with .Params.strings -}}
+  {{- $props = $props | append (dict "@type" "PropertyValue" "name" "Strings" "value" (printf "%v" .)) -}}
+{{- end -}}
+{{- with .Params.finish -}}
+  {{- $props = $props | append (dict "@type" "PropertyValue" "name" "Finish" "value" .) -}}
+{{- end -}}
+{{- $product := dict
+  "@context" "https://schema.org/"
+  "@type" $type
+  "name" .Title
+  "description" $description
+  "image" $images
+  "offers" $offer
+-}}
+{{- with .Params.sku | default .Params.serial -}}{{- $product = merge $product (dict "sku" .) -}}{{- end -}}
+{{- with .Params.serial -}}{{- $product = merge $product (dict "serialNumber" .) -}}{{- end -}}
+{{- if gt (len $props) 0 -}}{{- $product = merge $product (dict "additionalProperty" $props) -}}{{- end -}}
+{{- with .Params.brand -}}{{- $product = merge $product (dict "brand" (dict "@type" "Brand" "name" .)) -}}{{- end -}}
+{{- with .Params.model -}}{{- $product = merge $product (dict "model" .) -}}{{- end -}}
+{{- with .Params.material -}}{{- $product = merge $product (dict "material" .) -}}{{- end -}}
+{{- with .Params.color -}}{{- $product = merge $product (dict "color" .) -}}{{- end -}}
+{{- with .Params.category -}}{{- $product = merge $product (dict "category" .) -}}{{- end -}}
+{{- with .Params.productionDate -}}{{- $product = merge $product (dict "productionDate" .) -}}{{- end -}}
+<script type="application/ld+json">
+{{ jsonify (dict "indent" "  ") $product | safeJS }}
+</script>
+{{- end -}}

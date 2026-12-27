@@ -5,7 +5,7 @@
   {{ partial "head-meta.html" . }}
 
   {{ block "schema-dot-org" . }}
-  <!-- schema.org metadata differs for Nodes and Pages -->
+    {{ partial "product-schema.html" . }}
   {{ end }}
 
   <link rel="canonical" href="{{ .Permalink }}">

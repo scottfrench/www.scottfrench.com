@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>kauer-guitars on Scott French</title>
+    <title>Kauer-Guitars on Scott French</title>
     <link>/tags/kauer-guitars/</link>
-    <description>Recent content in kauer-guitars on Scott French</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Kauer-Guitars on Scott French</description>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 16 Oct 2023 00:00:00 +0000</lastBuildDate><atom:link href="/tags/kauer-guitars/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 16 Oct 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="/tags/kauer-guitars/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Kauerfest 2023</title>
       <link>/journal/2023/10/16/kauerfest-2023/</link>
       <pubDate>Mon, 16 Oct 2023 00:00:00 +0000</pubDate>
-      
       <guid>/journal/2023/10/16/kauerfest-2023/</guid>
-      <description>I had a fun day down at Kauer Guitars&#39; Kauerfest 2023 on the 16th. I met some cool people and there were many nice guitars. Above all it&#39;s always very interesting to get a look inside someone&#39;s production and see how they do things. It&#39;s been really cool watching Kauer grow and gain a large following. I could see many people there were very invested in Doug&#39;s instruments and community which was very impressive and inspiring.</description>
+      <description>&lt;p class=&#34;g-0&#34;&gt;&#xA;    I had a fun day down at &lt;a href=&#34;https://www.kauerguitars.com&#34; target=&#34;_blank&#34;&gt;Kauer Guitars&lt;/a&gt;&#39; Kauerfest 2023 on the 16th.&#xA;    I met some cool people and there were many nice guitars. Above all it&#39;s always very interesting to get a look&#xA;    inside someone&#39;s production and see how they do things. It&#39;s been really cool watching Kauer grow and gain a&#xA;    large following. I could see many people there were very invested in Doug&#39;s instruments and community which&#xA;    was very impressive and inspiring. It was also great to meet a few of Kauer&#39;s very talented employees. It was&#xA;    obvious how much buy-in and pride they had in working there.&#xA;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>
