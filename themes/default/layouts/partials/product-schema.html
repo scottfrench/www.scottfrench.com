@@ -35,14 +35,7 @@
 {{- with .Params.finish -}}
   {{- $props = $props | append (dict "@type" "PropertyValue" "name" "Finish" "value" .) -}}
 {{- end -}}
-{{- $product := dict
-  "@context" "https://schema.org/"
-  "@type" $type
-  "name" .Title
-  "description" $description
-  "image" $images
-  "offers" $offer
--}}
+{{- $product := dict "@context" "https://schema.org/" "@type" $type "name" .Title "description" $description "image" $images "offers" $offer -}}
 {{- with .Params.sku | default .Params.serial -}}{{- $product = merge $product (dict "sku" .) -}}{{- end -}}
 {{- with .Params.serial -}}{{- $product = merge $product (dict "serialNumber" .) -}}{{- end -}}
 {{- if gt (len $props) 0 -}}{{- $product = merge $product (dict "additionalProperty" $props) -}}{{- end -}}
